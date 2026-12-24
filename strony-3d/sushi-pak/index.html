@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Demo strony 3D: sushi | HaloFilm Polska</title>
+<meta name="robots" content="noindex">
+<style>.demo{position:absolute;z-index:13;left:0;right:0;bottom:3px;text-align:center;font-size:12px;line-height:18px;color:var(--ink);pointer-events:none}.demo a{pointer-events:auto;color:inherit}</style>
+<meta name="description" content="15 zestawów Deluxepak w Białymstoku, od 16 do 48 kawałków. Ceny od 99 zł. Wybierz zestaw i zamów online.">
+<meta name="theme-color" content="#ff5226">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff5226'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%232b0800'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-CnZ4kkKq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xOGjSCyT.css">
+</head>
+<body>
+<a class="skip" href="#zestawy">Przejdź do listy zestawów</a>
+
+<header class="top">
+  <a class="brand" href="#start">Sushi Pak</a>
+  <div class="top-right">
+    <a class="btn btn-top" id="topCta" href="#zestawy">Zamów</a>
+    <button class="burger" id="menuOpen" aria-haspopup="dialog" aria-controls="menu"><span class="burger-lines" aria-hidden="true"></span>Menu</button>
+  </div>
+</header>
+
+<dialog class="menu" data-lenis-prevent id="menu" aria-label="Menu">
+  <div class="menu-bar">
+    <span class="brand">Sushi Pak</span>
+    <button class="burger" id="menuClose">Zamknij</button>
+  </div>
+  <nav class="menu-main" id="menuMain" aria-label="Zestawy na stronie"></nav>
+  <div class="menu-side">
+    <a href="#zestawy">Wszystkie zestawy</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="tel:+48886727999">+48 886 727 999</a>
+  </div>
+</dialog>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+  <div class="stage" id="start">
+    <div class="panels" id="panels"></div>
+    <div class="drag" id="drag" tabindex="0" role="slider" aria-label="Obrót produktu" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></div>
+    <div class="demo">Demo <a href="/strony-3d/">HaloFilm</a>, nieoficjalna strona Sushi Pak</div>
+    <p class="hint" id="hint">Przeciągnij, aby obrócić</p>
+    <p class="load" id="load" aria-hidden="true">0%</p>
+    <nav class="picker" id="picker" aria-label="Wybierz sekcję"></nav>
+  </div>
+
+  <section class="list" id="zestawy" aria-labelledby="listTitle">
+    <div class="list-head">
+      <h2 id="listTitle" data-lit>Wszystkie zestawy</h2>
+      <div class="filters" role="group" aria-label="Filtruj według ceny">
+        <button aria-pressed="true" data-max="999" data-min="0">Wszystkie</button>
+        <button aria-pressed="false" data-min="0" data-max="150">Do 150 zł</button>
+        <button aria-pressed="false" data-min="151" data-max="200">151–200 zł</button>
+        <button aria-pressed="false" data-min="201" data-max="999">Ponad 200 zł</button>
+      </div>
+    </div>
+    <div id="rows"></div>
+    <p class="count" id="count" role="status"></p>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="contactTitle">
+    <h2 id="contactTitle" data-lit>Zamów w&nbsp;Białymstoku</h2>
+    <div class="contact-grid">
+      <div class="contact-cta">
+        <a class="btn btn-big" href="https://sushipak.pl/menu/deluxe_paki-bialystok/">Zamów online</a>
+        <a class="contact-tel" href="tel:+48886727999">+48 886 727 999</a>
+      </div>
+      <address>ul. Generała Józefa Bema 40<br>15-369 Białystok</address>
+      <ul>
+        <li><a href="https://instagram.com/sushipak.pl">Instagram</a></li>
+        <li><a href="https://www.facebook.com/sushipakpl">Facebook</a></li>
+        <li><a href="https://sushipak.pl/wp-content/uploads/2026/09/alergeny_pdf_pl.pdf">Alergeny</a></li>
+        <li><a href="https://sushipak.pl/regulamin-pl/">Regulamin</a></li>
+      </ul>
+    </div>
+    <p class="note">Ceny i składy z menu sushipak.pl, 23 grudnia 2026. Zdjęcia produktów to wizualizacje. Projekt pokazowy HaloFilm Polska, to nie jest oficjalna strona Sushi Pak.</p>
+  </section>
+</main>
+</body>
+</html>
