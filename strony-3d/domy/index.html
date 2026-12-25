@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Domy w 3D | demo HaloFilm</title>
+<meta name="description" content="Demo strony pracowni z domami w 3D. Trzy makiety, które obrócisz, w dzień i w nocy.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a9c9a4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2317402a'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-B0oC3O8f.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CbljF68Y.css">
+</head>
+<body>
+<a class="skip" href="#wybor">Przejdź do porównania domów</a>
+<header class="top">
+  <a class="brand" href="#start">Trzy Domy</a>
+  <div class="top-right">
+    <a class="btn btn-top" id="topCta" href="#wybor">Porównaj</a>
+    <button class="burger" id="menuOpen" aria-haspopup="dialog" aria-controls="menu"><span class="burger-lines" aria-hidden="true"></span>Menu</button>
+  </div>
+</header>
+<dialog class="menu" data-lenis-prevent id="menu" aria-label="Menu">
+  <div class="menu-bar"><span class="brand">Trzy Domy</span><button class="burger" id="menuClose">Zamknij</button></div>
+  <nav class="menu-main" id="menuMain" aria-label="Domy na stronie"></nav>
+  <div class="menu-side"><a href="#wybor">Porównaj domy</a><a href="#kontakt">O tej stronie</a><a href="/strony-3d/">Inne strony 3D</a></div>
+</dialog>
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+  <div class="stage" id="start">
+    <div class="panels" id="panels"></div>
+    <div class="drag" id="drag" tabindex="0" role="slider" aria-label="Obrót" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></div>
+    <p class="hint" id="hint">Przeciągnij, aby obrócić</p>
+    <p class="load" id="load" aria-hidden="true">0%</p>
+    <nav class="picker" id="picker" aria-label="Wybierz"></nav>
+    <button class="dusk" id="dusk" aria-pressed="false">Zapal światła</button>
+  </div>
+  <section class="homes" id="wybor" aria-labelledby="homesTitle"><h2 id="homesTitle" data-lit>Który jest Twój?</h2><div id="homes"></div></section>
+  <section class="contact" id="kontakt" aria-labelledby="contactTitle">
+    <h2 id="contactTitle" data-lit>Pokaż dom, zanim powstanie</h2>
+    <div class="contact-grid"><div class="contact-cta"><a class="btn btn-big" href="/strony-3d/#kontakt">Zamów taką stronę</a></div>
+      <p class="note">To demo HaloFilm. Pracownia, domy i metraże są wymyślone, a zdjęcia to wizualizacje.</p></div>
+  </section>
+</main>
+</body>
+</html>
