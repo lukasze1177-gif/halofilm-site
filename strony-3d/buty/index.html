@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buty w 3D | demo HaloFilm</title>
+<meta name="description" content="Demo sklepu z butami w 3D. Trzy modele, które obejrzysz z każdej strony, i wybór rozmiaru.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141113">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ff4a1c'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-yOdD4MAV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JwzXHseA.css">
+</head>
+<body>
+<a class="skip" href="#wybor">Przejdź do wyboru rozmiaru</a>
+<header class="top">
+  <a class="brand" href="#start">Krok</a>
+  <div class="top-right">
+    <a class="btn btn-top" id="topCta" href="#wybor">Rozmiar</a>
+    <button class="burger" id="menuOpen" aria-haspopup="dialog" aria-controls="menu"><span class="burger-lines" aria-hidden="true"></span>Menu</button>
+  </div>
+</header>
+<dialog class="menu" data-lenis-prevent id="menu" aria-label="Menu">
+  <div class="menu-bar"><span class="brand">Krok</span><button class="burger" id="menuClose">Zamknij</button></div>
+  <nav class="menu-main" id="menuMain" aria-label="Buty na stronie"></nav>
+  <div class="menu-side"><a href="#wybor">Wybierz rozmiar</a><a href="#kontakt">O tej stronie</a><a href="/strony-3d/">Inne strony 3D</a></div>
+</dialog>
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+  <div class="stage" id="start">
+    <div class="panels" id="panels"></div>
+    <div class="drag" id="drag" tabindex="0" role="slider" aria-label="Obrót" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"></div>
+    <p class="hint" id="hint">Przeciągnij, aby obrócić</p>
+    <p class="load" id="load" aria-hidden="true">0%</p>
+    <nav class="picker" id="picker" aria-label="Wybierz"></nav>
+  </div>
+  <section class="near" aria-label="Z bliska">
+    <figure><img src="./img/z-dzianina.webp" alt="Pomarańczowo-czerwona dzianina buta LAVA z czarnymi sznurówkami" loading="lazy"><figcaption><b>Dzianina</b>LAVA ma cholewkę w jednym kawałku, bez szwów na palcach.</figcaption></figure>
+    <figure><img src="./img/z-podeszwa.webp" alt="Przezroczysta, błękitna podeszwa buta ICE" loading="lazy"><figcaption><b>Podeszwa</b>ICE stoi na przezroczystej gumie, która wygląda jak lód.</figcaption></figure>
+    <figure><img src="./img/z-zamsz.webp" alt="Zielony zamsz i sznurówki buta MOSS" loading="lazy"><figcaption><b>Zamsz</b>MOSS łączy zamsz z mocną tkaniną i głębokim bieżnikiem.</figcaption></figure>
+  </section>
+  <section class="choose" id="wybor" aria-labelledby="chooseTitle">
+    <div class="show-shoe"><img id="shoe" src="./img/lava.webp" alt="But LAVA"></div>
+    <form id="form"><h2 id="chooseTitle">Wybierz parę</h2>
+      <fieldset class="models"><legend>Model</legend></fieldset><fieldset class="sizes"><legend>Rozmiar</legend></fieldset>
+      <div class="sum"><output id="sum"></output><button class="btn btn-big" type="submit">Dodaj do koszyka</button></div><p id="said" role="status"></p></form>
+  </section>
+  <section class="contact" id="kontakt" aria-labelledby="contactTitle">
+    <h2 id="contactTitle" data-lit>Twój produkt też tak może</h2>
+    <div class="contact-grid"><div class="contact-cta"><a class="btn btn-big" href="/strony-3d/#kontakt">Zamów taką stronę</a></div>
+      <p class="note">To demo HaloFilm. Marka Krok, buty i ceny są wymyślone, a zdjęcia to wizualizacje.</p></div>
+  </section>
+</main>
+</body>
+</html>
