@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C27Mmbu5.js";import{n as t,t as n}from"./SiteFooter-tp5pAdOz.js";import{F as r}from"./index-BwOfeqtd.js";var i=e();function a(){return(0,i.jsxs)(`div`,{className:`min-h-screen bg-background text-foreground`,children:[(0,i.jsx)(t,{}),(0,i.jsx)(`main`,{className:`pt-16`,children:(0,i.jsx)(r,{})}),(0,i.jsx)(n,{})]})}export{a as component};
