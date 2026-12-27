@@ -28,7 +28,7 @@ h3{font-weight:650;font-size:1.3rem;letter-spacing:-.015em;line-height:1.25}
 .hamb{display:none}
 
 /* spacer */
-#spacer{position:relative;height:1550svh}
+#spacer{position:relative;height:2500svh}
 .kadr{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#e9edef}
 .kadr canvas,.kadr video,.kadr picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .kadr::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(62% 92% at 0 82%,rgba(243,245,246,.97) 0,rgba(243,245,246,.93) 45%,rgba(243,245,246,.6) 70%,rgba(243,245,246,0) 100%);opacity:var(--mgla,0)}
@@ -110,7 +110,7 @@ footer img{height:80px;width:auto}footer p{max-width:60ch;font-size:.98rem;color
  .gora nav{position:fixed;inset:0;background:var(--tlo);flex-direction:column;align-items:flex-start;justify-content:center;gap:20px;padding:80px var(--bok) 100px;font-size:1.9rem;font-weight:300;letter-spacing:-.03em;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
  .gora nav .btn{font-size:1.05rem;letter-spacing:0;min-height:54px}
  .otwarte .gora nav{visibility:visible;opacity:1}.otwarte .logo{z-index:2}.otwarte{overflow:hidden}
- #spacer{height:1400svh}
+ #spacer{height:2250svh}
  .kadr{background:var(--tlo)}.kadr::before{height:96px;background:linear-gradient(180deg,rgba(243,245,246,.9),rgba(243,245,246,.7) 60%,rgba(243,245,246,0))}
  .kadr::after{opacity:1;background:linear-gradient(0deg,var(--tlo) 0,rgba(243,245,246,.96) 34%,rgba(243,245,246,.8) 44%,rgba(243,245,246,0) 60%)}
  .etap,.etap.start{left:var(--bok);right:58px;width:auto;top:53%;bottom:auto}
@@ -140,7 +140,7 @@ html:not(.js) #spacer{height:auto}html:not(.js) .kadr{position:static;height:aut
 
 /* karuzela 3D: obraca się razem z przewijaniem strony */
 @media(prefers-reduced-motion:no-preference){
-.js .uslugi{--w:min(78vw,640px,56svh);height:520svh;padding:0}
+.js .uslugi{--w:min(78vw,640px,56svh);height:800svh;padding:0}
 .js .karuzela{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;overflow:clip;display:flex;flex-direction:column;padding:104px 0 40px}
 .js .karuzela>header{margin-bottom:0}
 .js .scena3d{flex:1;position:relative;perspective:1500px;perspective-origin:50% 42%}
