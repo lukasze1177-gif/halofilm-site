@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<script id="w-ramce">if(window!==parent){document.documentElement.classList.add('w-ramce');(()=>{let s=false,n=1;const M=new Map,r=requestAnimationFrame.bind(window),k=cancelAnimationFrame.bind(window);window.requestAnimationFrame=f=>{if(!s)return r(f);const i=-(n++);M.set(i,f);return i};window.cancelAnimationFrame=i=>{M.delete(i)||k(i)};window.__stan=o=>{s=!o;if(o){const a=[...M.values()];M.clear();a.forEach(f=>r(f))}}})()}</script><style>html.w-ramce{scrollbar-width:none}html.w-ramce::-webkit-scrollbar{display:none}html.w-ramce :is(.wroc,.uw,.hf-wroc,.hf-cta,.hf-demo){display:none!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Buty w 3D | demo HaloFilm</title>
 <meta name="description" content="Demo sklepu z butami w 3D. Trzy modele na szklanych kartach, które obejrzysz z każdej strony.">
@@ -10,19 +11,19 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ff5a1f'/%3E%3C/svg%3E">
   <script type="module" crossorigin src="./assets/index-C1dUm3At.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DsUnNdHQ.css">
-</head>
+<!--hf--><style>.hf-wroc{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px 0 11px;border-radius:99px;font-size:15px;font-weight:600;line-height:1;letter-spacing:0;text-decoration:none;white-space:nowrap;pointer-events:auto;flex:none;background:#0c0d09;color:#fff;border:1px solid rgb(255 255 255/.28)}.hf-wroc svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.hf-wroc:focus-visible{outline:3px solid #d8ff3e;outline-offset:2px}@media(hover:hover){.hf-wroc:hover{background:#d8ff3e;color:#0c0d09}}.hf-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 17px;border-radius:99px;font-size:15px;font-weight:650;line-height:1;letter-spacing:0;text-decoration:none;white-space:nowrap;pointer-events:auto;flex:none;background:#d8ff3e;color:#0c0d09;box-shadow:0 0 0 1px rgb(12 13 9/.16)}.hf-cta:focus-visible{outline:3px solid #fff;outline-offset:2px}@media(hover:hover){.hf-cta:hover{background:#fff}}.top>.hf-cta{margin-right:18px}.hf-demo{position:absolute;left:var(--pad);bottom:54px;font-size:16px;line-height:1.4;color:#fff;pointer-events:none}@media(max-width:1000px){.hf-demo{left:0;right:0;bottom:4px;text-align:center;font-size:12.5px;color:var(--dim)}}.load b{display:none}.hf-poster{position:fixed;z-index:1;left:50%;top:46%;width:min(560px,82vw);height:auto;transform:translate(-50%,-50%);transition:opacity .6s;pointer-events:none}.entered .hf-poster{opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s}.load{top:78%!important}@media(max-width:1000px){.hf-cta{position:absolute;left:var(--pad);top:calc(env(safe-area-inset-top) + 72px);min-height:40px;padding:0 14px;font-size:14px}}.top>.hf-wroc{margin-right:16px}.top>.brand{margin-right:auto}@media(max-width:760px){.top>.hf-wroc{margin-right:10px;padding:0 12px 0 8px}}@media(max-width:374px){.hf-wroc{font-size:13px}.hf-wroc svg{width:16px}}</style><!--/hf--></head>
 <body>
 <a class="skip" href="#o-marce">Przejdź do listy butów</a>
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="load" id="load" role="progressbar" aria-label="Ładowanie strony" aria-valuemin="0" aria-valuemax="100"><i><b id="loadNum">0%</b></i></div>
-<header class="top">
+<!--hf--><img class="hf-poster" src="./img/lava.webp" alt="But Lava" fetchpriority="high"><!--/hf--><header class="top"><!--hf--><a class="hf-wroc" href="/strony-3d/" aria-label="Wróć do strony HaloFilm"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 10H5M9 6l-4 4 4 4"/></svg>HaloFilm</a><a class="hf-cta" href="/strony-3d/#start">Zamów taką stronę</a><!--/hf-->
   <a class="brand" href="#buty">Krok</a>
   <nav class="switch" aria-label="Główne"><a href="#buty" aria-current="true">Buty</a><a href="#o-marce">O marce</a><span aria-hidden="true"></span></nav>
 </header>
 <main id="home">
   <section class="helix" id="buty" aria-label="Buty">
     <div class="pin">
-      <h1 class="tag">Trzy buty na trzy różne drogi</h1>
+      <!--hf--><p class="hf-demo">Demo HaloFilm, marka wymyślona</p><!--/hf--><h1 class="tag">Trzy buty na trzy różne drogi</h1>
       <span class="wire" id="wire" aria-hidden="true"></span>
       <div class="copy" id="copy"><p class="meta" id="meta"></p><h2 id="title"></h2><p class="text" id="text"></p><a class="btn" id="open" href="#lava">Obejrzyj Lavę</a></div>
       <p class="hint" id="hint">Przewiń, aby zobaczyć kolejne</p>
@@ -31,10 +32,10 @@
   <section class="about" id="o-marce" aria-label="O marce"></section>
   <section class="contact" id="kontakt" aria-labelledby="contactTitle">
     <h2 id="contactTitle">Twój produkt też tak może</h2>
-    <a class="btn btn-full" href="/strony-3d/#kontakt">Zamów taką stronę</a>
-    <p class="note">To demo HaloFilm. Marka Krok, buty i ceny są wymyślone, a zdjęcia to wizualizacje. <a href="/strony-3d/">Inne strony 3D</a></p>
+    <a class="btn btn-full" href="/strony-3d/#start">Zamów taką stronę</a>
+    <p class="note">To demo HaloFilm. Marka Krok, buty i ceny są wymyślone, a zdjęcia to wizualizacje. <a href="/strony-3d/">Inne strony 3D</a><!--hf-->, <a href="/">strona główna HaloFilm</a><!--/hf--></p>
   </section>
 </main>
 <main id="pair" hidden></main>
-</body>
+<!--hf--><script>if(/\/en\//.test(document.referrer)&&location.pathname.startsWith('/strony-3d/')){document.querySelectorAll('.wroc,.hf-wroc').forEach(a=>a.href='/en/3d-websites/');document.querySelectorAll('.hf-cta').forEach(a=>{a.href='/en/3d-websites/#start';a.textContent='Order a site like this';a.lang='en'})}</script><!--/hf--></body>
 </html>
