@@ -1,0 +1,18 @@
+name: Rozpakuj R.brothers
+on:
+  push:
+    branches: [wgrywanie-rbrothers]
+permissions:
+  contents: write
+jobs:
+  rozpakuj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          cat halofilm.bundle.cz?? > /tmp/strona.bundle
+          echo "e57e02f2c37f2f7127bf6c9340538a00cc45af206dd21727acbc6f58eb7a571c  /tmp/strona.bundle" | sha256sum -c -
+          git fetch /tmp/strona.bundle main:refs/heads/rbrothers
+          git push origin rbrothers
