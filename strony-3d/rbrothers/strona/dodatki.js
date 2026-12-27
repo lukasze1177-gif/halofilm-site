@@ -11,6 +11,14 @@ addEventListener('load', () => setTimeout(() => {
       a.className = 'domy-btn'; a.href = DOMY; a.textContent = 'Domy pod klucz';
       cel.prepend(a);
     }
+    // Powrót do HaloFilm: tylko w kopii pokazowej na halofilmpolska.pl, nigdy na rbrothers.pl.
+    const logo = B.startsWith('/strony-3d/') && document.querySelector('header.premium-header > div > a');
+    if (logo && !document.querySelector('.hf-wroc')) {
+      const w = document.createElement('a');
+      w.className = 'hf-wroc'; w.href = '/strony-3d/'; w.setAttribute('aria-label', 'Wróć do strony HaloFilm');
+      w.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 10H5M9 6l-4 4 4 4"/></svg>HaloFilm';
+      logo.after(w);
+    }
     if (location.pathname.replace(/\/$/, '') !== B + '/oferta') return;
     const b = document.querySelector('main section .max-w-7xl');
     if (!b || b.querySelector('taras-3d')) return;
