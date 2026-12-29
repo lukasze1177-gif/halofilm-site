@@ -114,3 +114,21 @@
 .nh-d{gap:14px}
 .nh .guziki{width:100%}
 }
+
+
+/* Korekta 29.12: HD film wypełnia slot, czytelne hero, właściwa galeria. */
+.t3-e .film{position:absolute;inset:calc(var(--th)*.0125);width:auto;height:auto;overflow:hidden;background:#11130b}
+.t3-e .film img,.t3-e .film video,.nf-w .film,.nf-w .film img,.nf-w .film video{width:100%;height:100%;object-fit:cover;object-position:center}
+.nf-w .film{position:absolute;inset:0;background:#11130b}
+.nf-w .film img,.nf-w .film video{position:absolute;inset:0}
+#zdjecia,#filmy,#galeria{scroll-margin-top:84px}
+.pigula-cta.zamow{background:#ffffff1f;color:#fff;border:1px solid #ffffff30}
+@media (width<=760px){
+ .pigula-cta.zamow{display:none}
+ .nh-p:before{background:linear-gradient(180deg,#050604e8 0%,#0506048c 24%,#05060412 46%,#05060438 66%,#050604e6 100%)}
+ .nh h1{font-size:clamp(31px,9.2vw,42px);line-height:1.01;max-width:11.5em}
+ .nh-d{padding:14px;border:1px solid #ffffff2b;border-radius:18px;background:#05060466;backdrop-filter:blur(12px)}
+ .nh-d p{font-size:15.5px}
+ .nh .t3-e .film{inset:0}
+ .nh .t3-e .film img,.nh .t3-e .film video{object-position:center 42%}
+}
