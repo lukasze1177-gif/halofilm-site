@@ -92,3 +92,8 @@
 .lb-d{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:10px 4px}
 .lb-d button{padding:12px 8px;min-width:44px}
 @media (width<=760px){.oo article{grid-template-columns:1fr;gap:24px}.oo ul{grid-template-columns:1fr}.oo .guzik{width:100%}.ga{padding:64px 14px 34px}}
+
+/* Płynność oferty nieruchomości: filmy tylko w okienkach, lżejsze cienie na mobile. */
+.film video{pointer-events:none}
+@media (width<=760px){.nf-w{box-shadow:0 22px 38px -28px #1e1808a6;transition:none}.t3-f{box-shadow:0 16px 30px -18px #000a}.nh .t3-o,.nh .t3-f{will-change:auto}}
+@media (prefers-reduced-motion:reduce){.nf-w{transition:none}}
