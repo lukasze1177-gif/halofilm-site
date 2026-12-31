@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://halofilmpolska.pl/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/"/></url>
+<url><loc>https://halofilmpolska.pl/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/"/></url>
 <url><loc>https://halofilmpolska.pl/en/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/"/></url>
-<url><loc>https://halofilmpolska.pl/strony-3d/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/strony-3d/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/3d-websites/"/></url>
+<url><loc>https://halofilmpolska.pl/strony-3d/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/strony-3d/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/3d-websites/"/></url>
 <url><loc>https://halofilmpolska.pl/en/3d-websites/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pl" href="https://halofilmpolska.pl/strony-3d/"/><xhtml:link rel="alternate" hreflang="en" href="https://halofilmpolska.pl/en/3d-websites/"/></url>
 <url><loc>https://halofilmpolska.pl/polityka-prywatnosci/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://halofilmpolska.pl/en/privacy-policy/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://halofilmpolska.pl/nieruchomosci/</loc></url>
+<url><loc>https://halofilmpolska.pl/nieruchomosci/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://halofilmpolska.pl/filmy-reklamowe/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
