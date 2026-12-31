@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallmasters – malowanie natryskowe i szpachlowanie</title>
+<meta name="claude:search" content="Strona firmy Wallmasters: malowanie natryskowe i szpachlowanie natryskowe agregatem, remonty i prace budowlane dla klientów prywatnych i firm. Jasny wygląd premium z tęczowym logo domu w 3D, efektami 3D przy przewijaniu, animacją agregatu malującego ścianę, galerią realizacji z karuzelą 3D, porównaniem natrysku z metodą ręczną, cennikiem opisowym, pytaniami i odpowiedziami oraz formularzem wyceny. Landing page firmy wykończeniowej.">
+<meta name="description" content="Malowanie natryskowe i szpachlowanie natryskowe agregatem: równe ściany i sufity bez smug, szybciej na dużych metrażach. Wallmasters, siedziba pod Białymstokiem, realizacje w całej Polsce. Bezpłatna wycena.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Wallmasters">
+<meta property="og:title" content="Malowanie natryskowe i szpachlowanie natryskowe agregatem | Wallmasters">
+<meta property="og:description" content="Gładzie i farby nakładane agregatem: równa warstwa, bez śladów wałka. Domy, mieszkania, biura i hale w całej Polsce. Bezpłatna wycena.">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="icon" type="image/png" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f6f1;--bg2:#efebe3;--card:#fffefb;--line:#e1dbcf;--ink:#151412;--mute:#6a655c;--deep:#171512;
+--spec:linear-gradient(90deg,#4c1d95,#6d28d9 12%,#1d4ed8 30%,#16a34a 50%,#facc15 66%,#f97316 82%,#dc2626)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:500;line-height:1.06;margin:0;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,66px)}
+h2{font-size:clamp(30px,3.6vw,48px)}
+h3{font-size:21px;line-height:1.25;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(64px,9vw,124px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--bg2)}
+.lead{color:var(--mute);font-size:18px;max-width:60ch}
+.def{font-size:19px;max-width:62ch;color:#2b2823}
+.def strong{color:#000}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Outfit,Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);background:#efece5}
+.btn.main{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+.btn.main:hover{background:#000}
+.btn[aria-pressed=true]{border-color:var(--deep);background:var(--deep);color:#fff}
+:focus-visible{outline:2px solid #1d4ed8;outline-offset:3px}
+
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(248,246,241,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.on{border-color:var(--line)}
+nav{display:flex;align-items:center;gap:30px;height:80px;max-width:1320px;margin:0 auto;padding-inline:max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.brand svg{width:50px;height:50px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.12));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.brand:hover svg{transform:rotate(-4deg) scale(1.04)}
+.brand .wm{display:grid;line-height:1}
+.brand b{font:600 20px Outfit,sans-serif;letter-spacing:.24em;margin-right:-.24em}
+.brand small{font:500 9.5px Inter,sans-serif;letter-spacing:.32em;color:var(--mute);margin-top:6px}
+nav .links{display:flex;gap:28px;margin-left:auto}
+nav .links a{position:relative;text-decoration:none;color:#3d3933;font:500 14.5px Outfit,sans-serif;letter-spacing:.03em;padding:6px 0;white-space:nowrap;transition:color .3s}
+nav .links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:linear-gradient(90deg,#3c117a,#215da5,#2c9d71,#49bc39,#ffde2d,#fe831c,#fe531b);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+nav .links a:hover{color:var(--ink)}
+nav .links a:hover::after,nav .links a[aria-current=page]::after{transform:scaleX(1)}
+nav .btn{min-height:42px;padding:0 20px;font:500 14px Outfit,sans-serif;letter-spacing:.04em;flex:none}
+.brand{flex:none;white-space:nowrap}
+.brand svg{flex:none}
+nav .links a[aria-current=page]{color:var(--ink)}
+.mbtn,.cta .sm{display:none}
+#mnav{display:grid;padding:8px max(5vw,16px) 18px;border-top:1px solid var(--line);max-height:calc(100svh - 80px);overflow:auto}
+#mnav[hidden]{display:none}
+#mnav a{text-decoration:none;font:500 20px Outfit,sans-serif;padding:12px 0;border-bottom:1px solid var(--line)}
+#mnav a[aria-current=page]{color:var(--leafd)}
+@media(max-width:1100px){nav .links{display:none}nav .cta{margin-left:auto}.mbtn{display:inline-flex}}
+@media(max-width:1280px) and (min-width:1101px){nav{gap:22px}nav .links{gap:20px}nav .links a{font-size:14px;letter-spacing:.01em}}
+@media(max-width:480px){.cta .lg{display:none}.cta .sm{display:inline}nav{gap:8px;height:72px}.brand{gap:9px}.brand svg{width:40px;height:40px}.brand b{font-size:15px;letter-spacing:.14em;margin-right:-.14em}.brand small{font-size:7.5px;letter-spacing:.2em;margin-top:5px}nav .btn{padding:0 12px;min-height:38px}}
+@media(max-width:430px){.brand small{display:none}.brand b{font-size:16px}nav{padding-inline:14px}}
+@media(max-width:350px){.brand b{font-size:13px;letter-spacing:.1em;margin-right:-.1em}.brand svg{width:34px;height:34px}}
+
+/* hero */
+#hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:clamp(20px,4vw,60px);padding-top:110px;max-width:1360px;margin:0 auto;position:relative}
+#hero .txt{display:grid;gap:24px;position:relative;z-index:2}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--mute);font-size:15px;padding-top:6px;margin:0;list-style:none;padding-left:0}
+.facts b{color:var(--ink);font-weight:500}
+#stage{position:relative;aspect-ratio:1/1.05;width:100%;max-height:80svh;cursor:grab;touch-action:pan-y}
+#stage:active{cursor:grabbing}
+#stage::before{content:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;-webkit-mask-image:linear-gradient(#000 86%,transparent 100%);mask-image:linear-gradient(#000 86%,transparent 100%)}
+#stage svg.fallback{position:absolute;inset:10% 14% 22%;width:72%;height:68%;z-index:1}
+#stage.gl svg.fallback{display:none}
+.hint{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:13px;color:#8a8a93;z-index:2;pointer-events:none}
+@media(max-width:900px){#hero{grid-template-columns:1fr;padding-top:92px;min-height:auto}#stage{order:-1;max-width:540px;margin:0 auto;max-height:none}}
+
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.split .txt{display:grid;gap:22px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.ticks{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:baseline}
+.ticks li::before{content:"";flex:none;width:7px;height:7px;border-radius:1px;background:var(--leaf);transform:translateY(-2px) rotate(45deg)}
+.aud.biz .ticks,.svc.key{--c:#f4f1ea}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);display:grid;gap:14px}
+.panel h3{margin-bottom:2px}
+.panel p{color:var(--mute)}
+ol.num{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+ol.num li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start}
+ol.num li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 14px Outfit,sans-serif;background:var(--deep);color:#fff}
+ol.num b{display:block;font-weight:600}
+ol.num span{color:var(--mute);font-size:15px}
+
+/* spray demo */
+#demo .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:34px}
+@media(max-width:800px){#demo .head{grid-template-columns:1fr}}
+.sprayer{position:relative;border-radius:26px;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#fffefb,#e6e0d4 75%);border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.25);aspect-ratio:16/9;width:100%}
+@media(max-width:700px){.sprayer{aspect-ratio:4/3.4}}
+.sprayer canvas{position:absolute;inset:0;width:100%;height:100%}
+.sprayer .nogl{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);padding:20px;text-align:center}
+.sprayer.gl .nogl{display:none}
+.hud{position:absolute;left:18px;top:16px;right:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;pointer-events:none}
+.hud span{background:rgba(255,255,255,.88);box-shadow:0 2px 8px rgba(0,0,0,.08);padding:6px 12px;border-radius:999px}
+.bar{position:absolute;left:18px;right:18px;bottom:16px;height:4px;border-radius:2px;background:rgba(0,0,0,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--spec)}
+.controls{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:18px}
+.controls .grp{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed=true]{border-color:#111114;box-shadow:0 0 0 3px #fff inset}
+.note{font-size:13px;color:#73737c}
+
+/* compare table */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:20px;margin-top:34px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+thead th{font:600 16px Outfit,sans-serif;background:var(--bg2)}
+thead th:nth-child(2){color:var(--ink);box-shadow:inset 0 -3px 0 var(--leaf)}
+td:first-child{color:var(--mute);width:24%}
+
+/* services */
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+@media(max-width:800px){.head2{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:1200px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 36px -24px rgba(0,0,0,.22);display:grid;gap:12px;align-content:start;transform-style:preserve-3d;transition:border-color .3s}
+.svc:hover{border-color:#cfc9bc}
+.svc .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--bg2);color:var(--ink);transform:translateZ(30px)}
+.svc .ic svg{width:25px;height:25px}
+.svc h3{transform:translateZ(20px)}
+.svc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:14px;color:#3d3a34;background:var(--bg2);border-radius:999px;padding:5px 12px}
+.svc.key{background:var(--deep);color:#f4f1ea;border-color:var(--deep)}
+.svc.key .ic{background:#2a2621;color:#f4f1ea}.svc.key li{background:#2a2621;color:#e9e4da}
+.svc.key a{font-size:15px;color:#f4f1ea;text-underline-offset:4px;text-decoration:underline!important;text-decoration:none}
+
+/* audiences */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.aud{border-radius:24px;padding:clamp(26px,4vw,46px);display:grid;gap:16px;align-content:start;position:relative;overflow:hidden}
+.aud.priv{background:#fff;border:1px solid var(--line);box-shadow:0 18px 36px -24px rgba(0,0,0,.2)}
+.aud.biz{background:var(--deep);color:#f4f1ea}
+.aud p{opacity:.82;max-width:46ch}
+.aud .house{position:absolute;right:-30px;bottom:-30px;width:190px;height:190px;opacity:.12}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative;margin:clamp(32px,5vw,56px) 0 0;padding:0;list-style:none}
+.steps::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--spec);border-radius:2px}
+.steps li{padding-right:18px;display:grid;gap:8px;align-content:start}
+.steps i{display:block;width:25px;height:25px;border-radius:50%;background:var(--bg);border:3px solid var(--c);position:relative;z-index:1;margin-bottom:12px}
+.steps p{color:var(--mute);font-size:15px}
+@media(max-width:980px){.steps{grid-template-columns:1fr;gap:26px;padding-left:40px}.steps::before{left:11px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(#6d28d9,#1d4ed8,#16a34a,#facc15,#f97316,#dc2626)}.steps i{position:absolute;margin-left:-40px}.steps li{position:relative}}
+
+/* price */
+.factors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.factors li{background:var(--card);box-shadow:0 10px 24px -18px rgba(0,0,0,.2);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+@media(max-width:560px){.factors{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-top:clamp(32px,5vw,52px)}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+.faq{align-items:start}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:linear-gradient(var(--ink),var(--ink)) center/12px 1.5px no-repeat,linear-gradient(var(--ink),var(--ink)) center/1.5px 12px no-repeat;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding-bottom:22px}
+.faq h3{font-size:20px}
+.faq p{color:#45413a}
+
+/* area */
+.area{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:center}
+@media(max-width:860px){.area{grid-template-columns:1fr}}
+.big-stat{font:600 clamp(60px,10vw,140px)/.92 Outfit,sans-serif;background:var(--spec);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.03em}
+.regions{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.regions li{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;background:var(--card)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px)}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.cinfo{display:grid;gap:28px;align-content:start}
+address{font-style:normal}
+.cinfo dl{display:grid;gap:18px;margin:0}
+.cinfo dt{color:var(--mute);font-size:14px}
+.cinfo dd{margin:2px 0 0;font:500 20px Outfit,sans-serif}
+.cinfo dd.blank{color:#9a9aa3}
+form{background:var(--card);box-shadow:0 30px 60px -36px rgba(0,0,0,.3);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3.5vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form .full{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:#fbfaf7;border:1px solid var(--line);border-radius:12px;padding:13px 14px;min-height:48px;width:100%}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:#1d4ed8;outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;flex-direction:row;align-items:center;gap:8px;padding:0 14px;min-height:44px;border:1px solid var(--line);border-radius:999px;cursor:pointer;color:var(--ink);font-size:15px}
+.chips input{width:18px;min-height:0;height:18px;accent-color:#7f9a35}
+.chips label:has(input:checked){border-color:var(--leaf);background:var(--leaft)}
+#out{grid-column:1/-1;display:none;gap:12px;background:#f7f9f0;border:1px solid var(--leaf);border-radius:16px;padding:18px}
+#out.on{display:grid}
+#out pre{margin:0;white-space:pre-wrap;font:14px/1.55 Inter,sans-serif;color:#2a2a30}
+
+footer{border-top:1px solid var(--line);padding-block:40px;padding-inline:max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px}
+
+@media(prefers-reduced-motion:no-preference){.js .rev{opacity:0;transition:opacity .9s}.js .rev.in{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:12px 14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:4px 14px;padding-inline-start:calc(8em + 14px);text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:first-child{color:var(--ink);font-weight:600;padding-inline-start:14px}.stack td:first-child::before{display:none}}
+
+
+/* ---- main services + brands ---- */
+.msgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.msgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.msgrid{grid-template-columns:1fr}}
+.ms{position:relative;display:grid;gap:10px;align-content:start;padding:28px 26px 30px;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:0 1px 2px rgba(0,0,0,.04),0 22px 44px -30px rgba(0,0,0,.3);color:inherit;text-decoration:none;overflow:hidden}
+.ms::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#3c117a,#215da5,#2c9d71,#49bc39,#ffde2d,#fe831c,#fe531b);opacity:0;transition:opacity .5s}
+.ms:hover::before{opacity:1}
+.ms p{color:var(--mute)}
+.hx{width:64px;height:72px;display:grid;place-items:center;margin-bottom:8px;color:var(--ink);background:#f1ede5;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hx svg{width:32px;height:32px}
+.ms-q{background:var(--deep);border-color:var(--deep);color:#f4f1ea}
+.ms-q p{color:#b9b2a6}.ms-q .hx{background:#2a2621;color:#f4f1ea}
+.ms-q .more{margin-top:6px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.brands{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:800px){.brands{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.brandtile{display:grid;place-items:center;height:150px;padding:22px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 22px 44px -32px rgba(0,0,0,.3)}
+.brandtile img{max-width:78%;max-height:92px;width:auto;height:auto;object-fit:contain}
+@media(max-width:480px){.brandtile{height:120px;padding:16px}.brandtile img{max-height:72px}}
+
+
+/* ---- leaf accent ---- */
+:root{--leaf:#9ab64c;--leafd:#5d7424;--leaft:#f0f4e3}
+::selection{background:#d9e6b4;color:var(--ink)}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(154,182,76,.18)}
+.btn.main:hover{box-shadow:0 0 0 4px rgba(154,182,76,.32),0 10px 24px -12px rgba(0,0,0,.45)}
+.hx{background:var(--leaft)}
+.ms:hover .hx{background:#e4ecc9}
+.ms-q{background:var(--leaf);border-color:var(--leaf);color:#1b1d12}
+.ms-q p{color:#2f3519}
+.ms-q .hx{background:#1b1d12;color:var(--leaf)}
+.ms-q .more{color:#1b1d12}
+.faq details[open] summary::after{background:linear-gradient(#1b1d12,#1b1d12) center/12px 1.5px no-repeat,linear-gradient(#1b1d12,#1b1d12) center/1.5px 12px no-repeat,var(--leaf);border-color:var(--leaf)}
+.brandtile:hover{border-color:var(--leaf)}
+/* ---- alive 3D ---- */
+.band{position:relative;overflow:clip}
+.band>.wrap{position:relative;z-index:1}
+.deco{position:absolute;z-index:0;pointer-events:none;width:var(--sz,260px);aspect-ratio:1;opacity:var(--op,.14);will-change:transform}
+.deco svg{width:100%;height:100%;display:block}
+.glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .5s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.35),rgba(255,255,255,0) 45%);mix-blend-mode:soft-light}
+.ms-q .glare,.gl-dark .glare{background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.22),rgba(255,255,255,0) 45%);mix-blend-mode:normal}
+.s3d.hov .glare{opacity:1}
+.s3d{transition:box-shadow .5s}
+.s3d.hov{box-shadow:0 30px 56px -32px rgba(0,0,0,.32)}
+.tcard .frame,.wide{overflow:hidden}
+.tcard .frame img,.wide img{will-change:transform;transform:scale(1.08)}
+@media(prefers-reduced-motion:no-preference){
+ .js .rev h2{transform:translateY(18px);opacity:0;transition:transform 1s cubic-bezier(.16,.84,.24,1),opacity 1s}
+ .js .rev.in h2{transform:none;opacity:1}
+ .brandtile img{animation:flo 5s ease-in-out infinite alternate}
+ .brandtile:nth-child(2) img{animation-delay:-1.2s}.brandtile:nth-child(3) img{animation-delay:-2.4s}.brandtile:nth-child(4) img{animation-delay:-3.6s}
+ .ms:nth-child(2n) .hx{animation-delay:-2s}.ms:nth-child(3n) .hx{animation-delay:-3.3s}
+}
+@keyframes flo{from{transform:translate3d(0,-2px,0)}to{transform:translate3d(0,2px,0)}}
+.brandtile{perspective:600px}
+/* ---- 3D extras ---- */
+.s3d{will-change:transform;backface-visibility:hidden}
+.logo3d{width:clamp(120px,16vw,180px);aspect-ratio:1;perspective:700px;margin-bottom:18px}
+.logo3d .rot{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:sw 6s ease-in-out infinite alternate}
+.logo3d svg{position:absolute;inset:0;width:100%;height:100%}
+@keyframes sw{from{transform:rotateY(-34deg) rotateX(10deg)}to{transform:rotateY(34deg) rotateX(-6deg)}}
+@media(prefers-reduced-motion:reduce){.logo3d .rot{transform:rotateY(-22deg)}}
+.wide{margin:0 0 18px;border-radius:24px;overflow:hidden;aspect-ratio:16/7;box-shadow:0 30px 60px -36px rgba(0,0,0,.4)}
+.wide img,.tcard .frame img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:700px){.wide{aspect-ratio:4/3}}
+/* ---- tabs ---- */
+.page>section:first-child{padding-top:clamp(110px,12vw,150px)}
+.tease{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.tease{grid-template-columns:1fr}}
+.tcard{display:grid;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 22px 44px -30px rgba(0,0,0,.35);transform-style:preserve-3d}
+.tcard .frame{border-radius:0;box-shadow:none;aspect-ratio:16/10}
+.tcard .tb{padding:22px 24px 26px;display:grid;gap:10px}
+.tcard p{color:var(--mute)}
+.tcard .more{font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.tcard:hover .more{text-decoration-thickness:2px}
+/* ---- gallery ---- */
+#galeria .gtop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 60px;align-items:center}
+#galeria .gtop .txt{display:grid;gap:18px}
+#galeria h2.big{font-size:clamp(38px,5vw,64px)}
+@media(max-width:700px){#galeria .gtop{grid-template-columns:1fr}#galeria .gtop .logo3d{order:-1}}
+.fil{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.fil .btn{min-height:44px;padding:0 18px;font-size:15px}
+.flowwrap{padding-bottom:clamp(30px,5vw,60px);overflow:hidden}
+.flow{--fw:clamp(250px,46vw,540px);display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px calc(50% - var(--fw)/2) 30px;perspective:1300px;scrollbar-width:none;outline-offset:-4px}
+.flow::-webkit-scrollbar{display:none}
+.fitem{flex:none;width:var(--fw);scroll-snap-align:center;border:0;background:none;padding:0 12px;cursor:pointer;color:inherit;text-align:left;font:inherit;transform-style:preserve-3d}
+.frame{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:var(--bg2);box-shadow:0 34px 50px -30px rgba(0,0,0,.5)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{display:grid;gap:2px;padding:14px 4px 0}
+.cap b{font:600 17px Outfit,sans-serif}
+.cap span{font-size:14px;color:var(--mute)}
+.fnav{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.fnav span{min-width:12ch;text-align:center;color:var(--mute);font-size:15px}
+.ggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}
+@media(max-width:900px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ggrid{grid-template-columns:1fr}}
+.gtile{margin:0;cursor:pointer;transform-style:preserve-3d}
+.gtile .frame{box-shadow:0 22px 40px -26px rgba(0,0,0,.45)}
+.cta2{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+/* illustrated rooms */
+.pic{position:absolute;inset:0;background:var(--w);overflow:hidden}
+.pic i{position:absolute;inset:0;display:block}
+.pic .ce{background:color-mix(in srgb,var(--w),#fff 40%);clip-path:polygon(0 0,100% 0,76% 20%,24% 20%)}
+.pic .l{background:color-mix(in srgb,var(--w),#000 18%);clip-path:polygon(0 0,24% 20%,24% 70%,0 100%)}
+.pic .r{background:color-mix(in srgb,var(--w),#000 7%);clip-path:polygon(100% 0,76% 20%,76% 70%,100% 100%)}
+.pic .b{background:var(--w);clip-path:polygon(24% 20%,76% 20%,76% 70%,24% 70%)}
+.pic .f{background:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 1px,transparent 1px 9%),linear-gradient(#caa274,#8c6441);clip-path:polygon(24% 70%,76% 70%,100% 100%,0 100%)}
+.pic .win{inset:28% 31% 44% 51%;background:linear-gradient(160deg,#fff,#d9e6ee);box-shadow:inset 0 0 0 5px #fbfaf6}
+.pic .sh{background:linear-gradient(112deg,rgba(255,255,255,.4),transparent 38%),radial-gradient(55% 35% at 62% 100%,rgba(0,0,0,.2),transparent)}
+.pic.hall .f{background:linear-gradient(#b3b0a9,#77746d)}
+.pic.hall .ce{background:repeating-linear-gradient(90deg,#4d5057 0 3px,transparent 3px 11%),color-mix(in srgb,var(--w),#fff 25%)}
+.pic.hall .win{inset:24% 27% 56% 27%;background:linear-gradient(#f7fbff,#d5e2eb);box-shadow:inset 0 0 0 4px #9ea3a9}
+.pic.house .ce{clip-path:none;background:linear-gradient(#c9dce8,#f4efe5)}
+.pic.house .l,.pic.house .r{display:none}
+.pic.house .b{clip-path:polygon(20% 50%,50% 20%,80% 50%,80% 84%,20% 84%)}
+.pic.house .f{clip-path:polygon(0 82%,100% 82%,100% 100%,0 100%);background:linear-gradient(#a4b38e,#76875f)}
+.pic.house .win{inset:58% 56% 26% 30%;box-shadow:inset 0 0 0 4px #4a4640}
+.pic.stairs .f{background:repeating-linear-gradient(170deg,#c9c3b7 0 8%,#a9a397 8% 10%)}
+dialog#lb{border:0;padding:0;border-radius:24px;max-width:min(980px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+dialog#lb::backdrop{background:rgba(23,21,18,.72)}
+.lbpic{position:relative;aspect-ratio:4/3;max-height:72vh;width:100%}
+.lbpic img{width:100%;height:100%;object-fit:contain;background:#111}
+.lbbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:18px 22px}
+.lbbar div:first-child{display:grid}
+.lbbar span{color:var(--mute);font-size:14px}
+.lbbar .grp{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="g" x1="270" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#4c1d95"/><stop offset=".22" stop-color="#1d4ed8"/><stop offset=".46" stop-color="#16a34a"/><stop offset=".64" stop-color="#facc15"/><stop offset=".82" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626"/>
+  </linearGradient>
+  <linearGradient id="gd" x1="270" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#241046"/><stop offset=".22" stop-color="#0f2566"/><stop offset=".46" stop-color="#0b4f24"/><stop offset=".64" stop-color="#7a6208"/><stop offset=".82" stop-color="#7a370b"/><stop offset="1" stop-color="#6b1313"/>
+  </linearGradient>
+  <symbol id="markd" viewBox="250 120 480 480"><path d="M290 582V388L492 162L696 388V560H402V430L560 268" fill="none" stroke="url(#gd)" stroke-width="44" stroke-miterlimit="3"/></symbol>
+  <symbol id="mark" viewBox="250 120 480 480"><image href="logo-mark.png" x="250" y="120" width="480" height="480"/></symbol>
+ </defs>
+</svg>
+
+<header id="top">
+ <nav aria-label="Główna nawigacja">
+  <a class="brand" href="#hero" aria-label="Wallmasters, strona główna"><svg aria-hidden="true"><use href="#mark"/></svg><span class="wm"><b>WALLMASTERS</b><small>TWOJE WNĘTRZE, NASZA ROBOTA</small></span></a>
+  <div class="links">
+   <a href="#malowanie-natryskowe">Malowanie natryskowe</a><a href="#szpachlowanie-natryskowe">Szpachlowanie natryskowe</a><a href="#remonty">Remonty i budowa</a><a href="#galeria">Galeria</a>
+  </div>
+  <a class="btn main cta" href="#kontakt"><span class="lg">Bezpłatna wycena</span><span class="sm">Wycena</span></a>
+  <button class="btn mbtn" type="button" id="mBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+ </nav>
+ <div id="mnav" hidden>
+  <a href="#hero">Strona główna</a><a href="#malowanie-natryskowe">Malowanie natryskowe</a><a href="#szpachlowanie-natryskowe">Szpachlowanie natryskowe</a><a href="#remonty">Prace remontowo-budowlane</a><a href="#galeria">Galeria realizacji</a><a href="#cena">Cena</a><a href="#faq">Pytania</a><a href="#kontakt">Kontakt</a>
+ </div>
+</header>
+
+<main id="home">
+ <section id="hero" class="band" aria-labelledby="h1">
+  <div class="txt">
+   <h1 id="h1">Malowanie natryskowe i szpachlowanie natryskowe agregatem</h1>
+   <p class="lead">Wallmasters nakłada gładzie i farby maszynowo: równą warstwą, bez śladów wałka i szybciej na dużych metrażach. Pracujemy w mieszkaniach, domach, biurach i halach. Siedziba pod Białymstokiem, realizacje w całej Polsce.</p>
+   <div class="ctas">
+    <a class="btn main" href="#kontakt">Zamów bezpłatną wycenę</a>
+    <a class="btn" href="#demo">Zobacz, jak działa natrysk</a>
+   </div>
+   <ul class="facts"><li><b>Agregaty</b> do gładzi i farby</li><li><b>Klienci prywatni i firmy</b></li><li><b>Wycena gratis</b></li></ul>
+  </div>
+  <div id="stage" role="img" aria-label="Logo Wallmasters w 3D: dom narysowany tęczową linią">
+   <svg class="fallback" aria-hidden="true"><use href="#mark"/></svg>
+   <span class="hint" aria-hidden="true">Przeciągnij, aby obrócić</span>
+  </div>
+ </section>
+
+
+ <section id="specjalnosci" class="band alt" aria-labelledby="h-spe">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-spe">Czym się zajmujemy</h2><p class="lead">Specjalizujemy się w natrysku agregatem. Wykonujemy też pełne remonty, wykończenia i prace budowlane.</p></div>
+   <p class="note" style="margin:-24px 0 22px">Zdjęcia poglądowe wygenerowane komputerowo.</p>
+   <div class="tease">
+    <a class="tcard rev" href="#malowanie-natryskowe"><div class="frame"><img src="img-malowanie.jpg" alt="Malarz maluje natryskowo ścianę agregatem w zabezpieczonym folią mieszkaniu" loading="lazy" decoding="async"></div><div class="tb"><h3>Malowanie natryskowe</h3><p>Farba nakładana agregatem: równe krycie bez śladów wałka i szybsza praca na dużych metrażach.</p><span class="more">Przejdź do zakładki</span></div></a>
+    <a class="tcard rev" href="#szpachlowanie-natryskowe"><div class="frame"><img src="img-szpachlowanie.jpg" alt="Natrysk gładzi agregatem na ścianę z płyt G-K i wyrównywanie szeroką szpachlą" loading="lazy" decoding="async"></div><div class="tb"><h3>Szpachlowanie natryskowe</h3><p>Gładź z agregatu na ścianach i sufitach. Gładka powierzchnia gotowa pod malowanie.</p><span class="more">Przejdź do zakładki</span></div></a>
+    <a class="tcard rev" href="#remonty"><div class="frame"><img src="img-remonty.jpg" alt="Wykończenie wnętrza w trakcie remontu: ściany G-K, drzwi i panele" loading="lazy" decoding="async"></div><div class="tb"><h3>Prace remontowo-budowlane</h3><p>Remonty i wykończenia wnętrz, zabudowy G-K, ocieplenia, budowa i przebudowa budynków.</p><span class="more">Przejdź do zakładki</span></div></a>
+   </div>
+  </div>
+ </section>
+
+
+ <section id="uslugi-glowne" class="band" aria-labelledby="h-ug">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-ug">Wykończenie wnętrz od gładzi po płytki</h2><p class="lead">Poza natryskiem wykonujemy całe wykończenie: ściany, sufity, zabudowy i łazienki.</p></div>
+   <div class="msgrid"><article class="ms rev"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="7" width="26" height="9" rx="3"/><path d="M34 11.5h4v9H23v6"/><rect x="20" y="26.5" width="6" height="15" rx="2.5"/></svg></div><h3>Malowanie pomieszczeń</h3><p>Ściany i sufity w mieszkaniach, domach i biurach. Wałkiem albo natryskiem, zależnie od powierzchni.</p></article><article class="ms rev"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h24l-4 14H16z"/><path d="M21 20v6h6v-6"/><rect x="20.5" y="26" width="7" height="16" rx="3.5"/><circle cx="24" cy="37" r="1.4"/></svg></div><h3>Gładzie</h3><p>Gładzie gipsowe na tynku i na płytach G-K. Ściana jest gotowa pod malowanie.</p></article><article class="ms rev"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="34" height="32" rx="1.5"/><path d="M18.5 8v32M29.5 8v32M7 24h11.5M29.5 18h11.5"/><circle cx="12" cy="13" r=".6"/><circle cx="35" cy="34" r=".6"/></svg></div><h3>Zabudowy z płyt G-K</h3><p>Ścianki działowe, sufity podwieszane i obudowy instalacji.</p></article><article class="ms rev"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14c4-5 12-7 18-4l6 1v7l-6-2-4 2v24h-6V18c-3-1-6 0-8 1z"/></svg></div><h3>Prace remontowe</h3><p>Remonty mieszkań, domów i lokali: od demontażu do sprzątania po pracach.</p></article><article class="ms rev"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h32v32H8zM8 18.7h32M8 29.3h32M18.7 8v32M29.3 8v32"/></svg></div><h3>Glazura i terakota</h3><p>Płytki na ścianach i podłogach w łazienkach, kuchniach i przedpokojach.</p></article><a class="ms ms-q rev" href="#kontakt"><div class="hx"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h17l8 8v28H12z"/><path d="M29 6v8h8"/><path d="M18 24h13M18 30h13M18 36h8"/><path d="M24.5 13.5c-1-.9-4-.9-4 1s4 1.2 4 3.2-3 2-4.2.9M22.5 12v1.3M22.5 19.4v1.2"/></svg></div><h3>Bezpłatna wycena usług</h3><p>Wycena nic nie kosztuje. Opisz zakres prac w formularzu, a przygotujemy ofertę.</p><span class="more">Zamów wycenę</span></a></div>
+  </div>
+ </section>
+
+ <section id="marki" class="band alt" aria-labelledby="h-marki">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-marki">Marki, z którymi pracujemy</h2><p class="lead">Na co dzień używamy farb i powłok tych producentów.</p></div>
+   <ul class="brands"><li class="brandtile rev"><img src="brand-flugger.png" alt="Flügger" loading="lazy" decoding="async"></li><li class="brandtile rev"><img src="brand-beckers.png" alt="Beckers" loading="lazy" decoding="async"></li><li class="brandtile rev"><img src="brand-caparol.png" alt="Caparol" loading="lazy" decoding="async"></li><li class="brandtile rev"><img src="brand-sigma.png" alt="Sigma Coatings" loading="lazy" decoding="async"></li></ul>
+  </div>
+ </section>
+
+ <section id="demo" class="band" aria-labelledby="h-demo">
+  <div class="wrap">
+   <div class="head rev">
+    <h2 id="h-demo">Zobacz, jak agregat pokrywa ścianę</h2>
+    <p class="lead">Najpierw warstwa gładzi, potem farba. Wybierz etap i kolor, a dysza przejdzie ścianę pasami, tak jak podczas prawdziwej pracy.</p>
+   </div>
+   <div class="sprayer rev" id="sprayer">
+    <div class="nogl">Animacja 3D wymaga przeglądarki z obsługą WebGL.</div>
+    <div class="hud"><span id="phase">Surowa ściana</span><span id="pct">0%</span></div>
+    <div class="bar"><i id="barI"></i></div>
+   </div>
+   <div class="controls">
+    <div class="grp">
+     <button class="btn" type="button" id="bSzp" aria-pressed="false">Szpachlowanie natryskowe</button>
+     <button class="btn" type="button" id="bMal" aria-pressed="false">Malowanie natryskowe</button>
+     <button class="btn" type="button" id="bReset">Od nowa</button>
+    </div>
+    <div class="grp" id="colors" aria-label="Kolor farby"></div>
+   </div>
+   <p class="note" style="margin-top:12px">Animacja poglądowa. Rzeczywisty czas pracy zależy od metrażu, podłoża i materiału.</p>
+  </div>
+ </section>
+
+
+
+
+ <section id="dla-kogo" class="band" aria-labelledby="h-dla">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-dla">Dla domu i dla dużych inwestycji</h2><p class="lead">Malujemy i szpachlujemy pojedyncze mieszkania oraz obiekty komercyjne i przemysłowe.</p></div>
+   <figure class="wide rev"><img src="img-hala.jpg" alt="Malowanie natryskowe wysokiej ściany w hali magazynowej z rusztowania jezdnego" loading="lazy" decoding="async"></figure>
+   <div class="two">
+    <article class="aud priv rev">
+     <h3>Klienci prywatni</h3>
+     <p>Mieszkanie od dewelopera, dom po budowie albo generalny remont. Gładzie i malowanie natryskowe oraz kompletne wykończenie wnętrza.</p>
+     <ul class="ticks"><li>Gładzie natryskowe ścian i sufitów</li><li>Malowanie natryskowe mieszkań i domów</li><li>Remonty łazienek, panele, drzwi, zabudowy G-K</li><li>Ocieplenie poddasza</li></ul>
+     <svg class="house" aria-hidden="true"><use href="#mark"/></svg>
+    </article>
+    <article class="aud biz rev">
+     <h3>Firmy i duże obiekty</h3>
+     <p>Biura, lokale usługowe, hale i obiekty przemysłowe. Na dużych metrażach natrysk agregatem daje największą przewagę czasową.</p>
+     <ul class="ticks"><li>Malowanie natryskowe hal i magazynów</li><li>Szpachlowanie maszynowe biur i lokali</li><li>Konstrukcje stalowe, bramy przemysłowe</li><li>Rozbudowa i przebudowa budynków</li></ul>
+     <svg class="house" aria-hidden="true"><use href="#mark"/></svg>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section id="proces" class="band alt" aria-labelledby="h-pro">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-pro">Jak pracujemy</h2><p class="lead">Od pierwszego kontaktu do posprzątanego wnętrza.</p></div>
+   <ol class="steps rev">
+    <li style="--c:#6d28d9"><i></i><h3>Kontakt</h3><p>Opisujesz zakres prac i metraż.</p></li>
+    <li style="--c:#1d4ed8"><i></i><h3>Bezpłatna wycena</h3><p>Oględziny lub wycena ze zdjęć, termin i koszt.</p></li>
+    <li style="--c:#16a34a"><i></i><h3>Zabezpieczenie</h3><p>Oklejamy okna, podłogi i instalacje.</p></li>
+    <li style="--c:#a3c614"><i></i><h3>Gładź natryskowa</h3><p>Natrysk, wyrównanie, szlif, grunt.</p></li>
+    <li><i></i><h3>Malowanie natryskowe</h3><p>Równe krycie ścian i sufitów.</p></li>
+    <li><i></i><h3>Sprzątanie i odbiór</h3><p>Zdejmujemy folie i oddajemy czyste wnętrze.</p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="cena" class="band" aria-labelledby="h-cena">
+  <div class="wrap split">
+   <div class="txt rev">
+    <h2 id="h-cena">Ile kosztuje malowanie natryskowe i szpachlowanie natryskowe?</h2>
+    <p class="def">Cenę ustalamy indywidualnie po oględzinach albo na podstawie zdjęć i metrażu. <strong>Wycena jest bezpłatna.</strong> Na dużych powierzchniach natrysk często obniża koszt robocizny, bo praca idzie szybciej.</p>
+    <div class="ctas"><a class="btn main" href="#kontakt">Poproś o wycenę</a></div>
+   </div>
+   <div class="rev" style="display:grid;gap:16px">
+    <h3>Od czego zależy cena</h3>
+    <ul class="factors">
+     <li>Metraż ścian i sufitów</li>
+     <li>Stan i rodzaj podłoża</li>
+     <li>Liczba warstw gładzi i farby</li>
+     <li>Rodzaj i ilość materiału</li>
+     <li>Wysokość pomieszczeń i dostęp</li>
+     <li>Zakres zabezpieczeń i termin</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="faq" class="band alt" aria-labelledby="h-faq">
+  <div class="wrap">
+   <div class="head2 rev"><h2 id="h-faq">Pytania o malowanie i szpachlowanie natryskowe</h2><p class="lead">Kliknij pytanie, aby zobaczyć odpowiedź.</p></div>
+   <div class="faq">
+    <details class="rev"><summary><h3>Czym różni się malowanie natryskowe od malowania wałkiem?</h3></summary><p>Przy malowaniu natryskowym agregat rozpyla farbę pod ciśnieniem, więc trafia ona na ścianę cienką, równą warstwą, bez śladów wałka i zacieków. Na dużych, pustych powierzchniach praca idzie znacznie szybciej. Wałek lepiej sprawdza się przy małych poprawkach i w zamieszkałych pomieszczeniach, gdzie trudno wszystko zabezpieczyć.</p></details>
+    <details class="rev"><summary><h3>Czy malowanie natryskowe brudzi? Czy trzeba wynieść meble?</h3></summary><p>Mgiełka farby osiada w pobliżu malowanej powierzchni, dlatego przed natryskiem oklejamy folią i taśmą okna, podłogi, drzwi, gniazdka i wszystko, co zostaje w pomieszczeniu. Najlepiej, gdy wnętrze jest puste. Meble, których nie da się wynieść, szczelnie owijamy. Po pracy zdejmujemy zabezpieczenia i sprzątamy.</p></details>
+    <details class="rev"><summary><h3>Jakie farby nadają się do malowania natryskowego?</h3></summary><p>Do natrysku nadaje się większość farb emulsyjnych do wnętrz, w tym lateksowe, akrylowe i winylowe, a także grunty. Rozcieńczenie i dobór dyszy ustalamy według karty technicznej producenta danej farby.</p></details>
+    <details class="rev"><summary><h3>Czy szpachlowanie natryskowe jest lepsze od ręcznego?</h3></summary><p>Na dużych powierzchniach tak: agregat nakłada masę równą warstwą i szybciej niż ręcznie, a ściana wymaga mniej poprawek. Przy drobnych naprawach, pojedynczych ścianach i miejscowych ubytkach szybsze i tańsze bywa szpachlowanie ręczne. Metodę dobieramy do zakresu prac.</p></details>
+    <details class="rev"><summary><h3>Na jakie podłoża można położyć gładź natryskową?</h3></summary><p>Gładź natryskową kładziemy na płytach gipsowo-kartonowych, tynkach gipsowych i cementowo-wapiennych oraz na starych ścianach po przygotowaniu podłoża: usunięciu luźnych warstw, wypełnieniu ubytków i zagruntowaniu.</p></details>
+    <details class="rev"><summary><h3>Ile trwa malowanie natryskowe mieszkania?</h3></summary><p>Czas zależy od metrażu, liczby warstw gładzi i farby oraz czasu schnięcia materiałów. Sam natrysk jest szybki; najwięcej czasu zajmuje przygotowanie i zabezpieczenie wnętrza. Dokładny termin podajemy w bezpłatnej wycenie.</p></details>
+    <details class="rev"><summary><h3>Ile kosztuje malowanie natryskowe i szpachlowanie natryskowe?</h3></summary><p>Cenę ustalamy indywidualnie po oględzinach albo na podstawie zdjęć i metrażu. Wpływają na nią: powierzchnia ścian i sufitów, stan podłoża, liczba warstw, rodzaj materiału, wysokość pomieszczeń i ilość zabezpieczeń. Wycena jest bezpłatna.</p></details>
+    <details class="rev"><summary><h3>Czy Wallmasters wykonuje zlecenia dla firm i na dużych obiektach?</h3></summary><p>Tak. Malujemy i szpachlujemy biura, lokale usługowe, hale i obiekty przemysłowe. Na dużych metrażach natrysk agregatem daje największą przewagę czasową.</p></details>
+    <details class="rev"><summary><h3>Gdzie działa Wallmasters?</h3></summary><p>Siedziba firmy mieści się w Ignatkach-Kolonii pod Białymstokiem. Realizujemy zlecenia w całej Polsce, najczęściej w województwach podlaskim, mazowieckim, warmińsko-mazurskim, pomorskim, zachodniopomorskim, kujawsko-pomorskim, wielkopolskim i łódzkim.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section id="obszar" class="band" aria-labelledby="h-obs">
+  <div class="wrap area">
+   <div class="rev">
+    <div class="logo3d" aria-hidden="true"></div>
+    <div class="big-stat" aria-hidden="true">Cała Polska</div>
+    <p class="lead" style="margin-top:22px">Siedziba: <b style="color:var(--ink);font-weight:500">ul. Przemysłowa 42a, 16-001 Ignatki-Kolonia</b>, tuż pod Białymstokiem.</p>
+   </div>
+   <div class="rev" style="display:grid;gap:20px">
+    <h2 id="h-obs">Malowanie i szpachlowanie natryskowe w całej Polsce</h2>
+    <ul class="regions"><li>Podlaskie</li><li>Mazowieckie</li><li>Warmińsko-mazurskie</li><li>Pomorskie</li><li>Zachodniopomorskie</li><li>Kujawsko-pomorskie</li><li>Wielkopolskie</li><li>Łódzkie</li></ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="kontakt" class="band alt" aria-labelledby="h-kon">
+  <div class="wrap contact">
+   <div class="cinfo rev">
+    <h2 id="h-kon">Zamów bezpłatną wycenę</h2>
+    <p class="lead">Napisz, co i gdzie mamy zrobić. Odpowiemy z terminem oględzin lub wyceną ze zdjęć.</p>
+    <address>
+     <dl>
+      <div><dt>Telefon</dt><dd class="blank" id="tel">do uzupełnienia</dd></div>
+      <div><dt>E-mail</dt><dd class="blank" id="mail">do uzupełnienia</dd></div>
+      <div><dt>Adres</dt><dd>Wallmasters<br>ul. Przemysłowa 42a<br>16-001 Ignatki-Kolonia</dd></div>
+      <div><dt>NIP</dt><dd>966-221-61-52</dd></div>
+     </dl>
+    </address>
+   </div>
+   <form id="f" class="rev" novalidate>
+    <label>Imię i nazwisko lub firma<input id="name" autocomplete="name" required></label>
+    <label>Telefon<input id="phone" type="tel" autocomplete="tel" required></label>
+    <label class="full">Miejscowość inwestycji<input id="city" autocomplete="address-level2"></label>
+    <div class="full" style="display:grid;gap:8px"><span style="font-size:14px;color:var(--mute)">Zakres prac</span>
+     <div class="chips">
+      <label><input type="checkbox" id="sc0" value="Szpachlowanie natryskowe">Szpachlowanie natryskowe</label>
+      <label><input type="checkbox" id="sc1" value="Malowanie natryskowe">Malowanie natryskowe</label>
+      <label><input type="checkbox" id="sc2" value="Remont / wykończenie">Remont / wykończenie</label>
+      <label><input type="checkbox" id="sc3" value="Prace budowlane">Prace budowlane</label>
+      <label><input type="checkbox" id="sc4" value="Inne">Inne</label>
+     </div>
+    </div>
+    <label>Metraż (orientacyjnie, m²)<input id="area" type="number" inputmode="numeric" min="0"></label>
+    <label>Kiedy start?<select id="when"><option>Jak najszybciej</option><option>W ciągu miesiąca</option><option>W ciągu 3 miesięcy</option><option>Jeszcze nie wiem</option></select></label>
+    <label class="full">Opis<textarea id="msg" placeholder="Np. mieszkanie 60 m², gładź natryskowa i malowanie natryskowe, ściany z płyt G-K"></textarea></label>
+    <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><button class="btn main" type="submit">Przygotuj zapytanie</button><span class="note" id="err" role="status"></span></div>
+    <div id="out" aria-live="polite"><strong>Zapytanie gotowe do wysłania</strong><pre id="txt"></pre><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><button class="btn" type="button" id="copy">Kopiuj treść</button><span class="note">Formularz nie wysyła wiadomości sam. Skopiuj treść i wyślij ją SMS-em lub e-mailem.</span></div></div>
+   </form>
+  </div>
+ </section>
+</main>
+
+<main id="malowanie-natryskowe" class="page" hidden>
+ <section id="mal-info" class="band alt" aria-labelledby="h-mal">
+  <div class="wrap split">
+   <div class="txt rev">
+    <h2 id="h-mal">Malowanie natryskowe: czym jest i kiedy się opłaca</h2>
+    <p class="def"><strong>Malowanie natryskowe</strong> to nakładanie farby agregatem malarskim, który rozpyla ją pod wysokim ciśnieniem przez dyszę. Farba trafia na ścianę cienką, równą warstwą, bez śladów wałka i pędzla. Metoda najlepiej sprawdza się na dużych, pustych powierzchniach.</p>
+    <ul class="ticks">
+     <li>Jednolite krycie bez smug, pasów i zacieków</li>
+     <li>Szybsza praca na dużych metrażach ścian i sufitów</li>
+     <li>Farba dociera w narożniki, faktury i trudno dostępne miejsca</li>
+     <li>Ten sam standard wykończenia w całym obiekcie</li>
+    </ul>
+   </div>
+   <div class="panel rev">
+    <h3>Gdzie malujemy natryskowo</h3>
+    <ul class="ticks">
+     <li>Nowe mieszkania i domy w stanie deweloperskim</li>
+     <li>Ściany i sufity przy generalnych remontach</li>
+     <li>Biura, lokale usługowe i sklepy</li>
+     <li>Hale, magazyny i obiekty przemysłowe</li>
+     <li>Klatki schodowe i części wspólne budynków</li>
+    </ul>
+    <p>Przy małych poprawkach i w zamieszkałych pokojach często lepszy jest wałek. Doradzimy uczciwie, co się opłaca.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="porownanie" class="band alt" aria-labelledby="h-cmp">
+  <div class="wrap">
+   <div class="head2 rev">
+    <h2 id="h-cmp">Natrysk czy metoda ręczna?</h2>
+    <p class="lead">Obie metody mają swoje miejsce. Natrysk wygrywa na dużych, pustych powierzchniach, wałek i ręczna szpachla przy drobnych pracach.</p>
+   </div>
+   <div class="tbl rev">
+    <table class="stack">
+     <thead><tr><th>Cecha</th><th>Natrysk agregatem</th><th>Wałek i ręczna szpachla</th></tr></thead>
+     <tbody>
+      <tr><td>Równość warstwy</td><td>Jednolita grubość na całej ścianie</td><td>Zależy od ręki wykonawcy</td></tr>
+      <tr><td>Ślady narzędzi</td><td>Brak pasów i smug od wałka</td><td>Możliwe pasy i łączenia</td></tr>
+      <tr><td>Tempo na dużych metrażach</td><td>Znacznie szybciej</td><td>Wolniej</td></tr>
+      <tr><td>Zabezpieczenie wnętrza</td><td>Wymaga dokładnego oklejenia</td><td>Mniej pracy przy zabezpieczeniu</td></tr>
+      <tr><td>Kiedy wybrać</td><td>Nowe i puste wnętrza, biura, hale, klatki schodowe</td><td>Poprawki, pojedyncze ściany, zamieszkałe pokoje</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap cta2"><h2>Wycenimy Twoje ściany bezpłatnie</h2><a class="btn main" href="#kontakt">Zamów bezpłatną wycenę</a></div>
+ </section>
+</main>
+
+<main id="szpachlowanie-natryskowe" class="page" hidden>
+ <section id="szp-info" class="band alt" aria-labelledby="h-szp">
+  <div class="wrap split">
+   <div class="txt rev">
+    <h2 id="h-szp">Szpachlowanie natryskowe, czyli gładź z agregatu</h2>
+    <p class="def"><strong>Szpachlowanie natryskowe</strong> (maszynowe) polega na nanoszeniu masy szpachlowej agregatem i wyrównaniu jej szeroką szpachlą. Po wyschnięciu ścianę się szlifuje i gruntuje. Efekt to gładka powierzchnia gotowa pod malowanie, przygotowana szybciej niż przy ręcznym nakładaniu masy.</p>
+    <p class="lead">Gładź natryskową kładziemy na płytach G-K, tynkach gipsowych i cementowo-wapiennych oraz na starych ścianach po przygotowaniu podłoża.</p>
+   </div>
+   <div class="panel rev">
+    <h3>Jak wygląda szpachlowanie natryskowe krok po kroku</h3>
+    <ol class="num">
+     <li><div><b>Przygotowanie podłoża</b><span>Usuwamy luźne warstwy, wypełniamy ubytki, gruntujemy.</span></div></li>
+     <li><div><b>Zabezpieczenie</b><span>Oklejamy okna, podłogi, drzwi i instalacje.</span></div></li>
+     <li><div><b>Natrysk masy</b><span>Agregat nakłada gładź równą warstwą na ściany i sufity.</span></div></li>
+     <li><div><b>Wyrównanie</b><span>Szeroką szpachlą ściągamy masę na gładko.</span></div></li>
+     <li><div><b>Szlifowanie i kontrola</b><span>Szlifujemy i sprawdzamy płaszczyznę w świetle bocznym.</span></div></li>
+     <li><div><b>Gruntowanie</b><span>Ściana jest gotowa pod malowanie natryskowe.</span></div></li>
+    </ol>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap cta2"><h2>Wycenimy Twoje ściany bezpłatnie</h2><a class="btn main" href="#kontakt">Zamów bezpłatną wycenę</a></div>
+ </section>
+</main>
+
+<main id="remonty" class="page" hidden>
+ <section class="band alt" aria-labelledby="h-rem">
+  <div class="wrap split">
+   <div class="txt rev">
+    <h2 id="h-rem">Prace remontowo-budowlane</h2>
+    <p class="def">Poza natryskiem prowadzimy <strong>pełne remonty, wykończenia i prace budowlane</strong> dla klientów prywatnych i firm: od łazienki i zabudowy G-K po rozbudowę budynku.</p>
+   </div>
+   <div class="panel rev">
+    <h3>Jedna ekipa na cały zakres</h3>
+    <ul class="ticks"><li>Remont i wykończenie, a na koniec gładź i malowanie natryskowe</li><li>Jeden termin i jedna osoba do kontaktu</li><li>Mieszkania, domy, biura, lokale i hale</li></ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="uslugi" class="band" aria-labelledby="h-usl">
+  <div class="wrap">
+   <div class="head2 rev">
+    <h2 id="h-usl">Zakres usług remontowych i budowlanych</h2>
+    <p class="lead">Poza natryskiem prowadzimy remonty, wykończenia i prace budowlane. Jedna ekipa od ściany po cały budynek.</p>
+   </div>
+   <div class="grid">
+    <article class="svc key rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9h7v11H7zM9 9V6h3v3M14 11h3M17 7l2-1M17 11h3M17 15l2 1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Malowanie natryskowe</h3><ul><li>Mieszkania i domy</li><li>Lokale firmowe</li><li>Hale i magazyny</li></ul><a href="#malowanie-natryskowe">Więcej o malowaniu natryskowym</a></article>
+    <article class="svc key rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l9-9 6 6-9 3zM14 8l5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Szpachlowanie natryskowe</h3><ul><li>Gładzie maszynowe</li><li>Gładzie ręczne</li><li>Ściany i sufity</li></ul><a href="#szpachlowanie-natryskowe">Więcej o szpachlowaniu natryskowym</a></article>
+    <article class="svc rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h13v5H4zM17 6.5h3v6h-8v3" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="10.5" y="15.5" width="3" height="5" rx="1" fill="currentColor"/></svg></div><h3>Remonty i wykończenia</h3><ul><li>Wnętrza mieszkań i domów</li><li>Biura i lokale usługowe</li><li>Łazienki</li><li>Panele</li><li>Montaż drzwi</li><li>Zabudowy z płyt G-K</li><li>Glazura i terakota</li><li>Gładzie i malowanie pomieszczeń</li></ul></article>
+    <article class="svc rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10l8-7 8 7v10H9v-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Budowa domów i budynków</h3><ul><li>Technologia murowana</li><li>Rozbudowa i przebudowa</li><li>Remonty budynków</li></ul></article>
+    <article class="svc rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13l10-8 10 8M6 10v9h12v-9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Ocieplenia i izolacje</h3><ul><li>Ocieplanie dachów i poddaszy</li></ul></article>
+    <article class="svc rev"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V6M21 20V6M3 9h18M3 15h18M8 9v6M13 9v6M18 9v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Konstrukcje stalowe i bramy</h3><ul><li>Konstrukcje stalowe</li><li>Bramy wjazdowe</li><li>Bramy przemysłowe</li></ul></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap cta2"><h2>Wycenimy Twoje ściany bezpłatnie</h2><a class="btn main" href="#kontakt">Zamów bezpłatną wycenę</a></div>
+ </section>
+</main>
+
+<main id="galeria" class="page" hidden aria-labelledby="h-gal">
+ <section class="band" style="padding-top:clamp(110px,12vw,150px);padding-bottom:0">
+  <div class="wrap gtop">
+   <div class="txt">
+    <h2 id="h-gal" class="big">Galeria realizacji</h2>
+    <p class="lead">Malowanie natryskowe, szpachlowanie natryskowe, remonty, obiekty firmowe i budowa. Przesuń karuzelę palcem lub myszą albo wybierz kategorię.</p>
+    <p class="note">Na razie w kadrach są ilustracje. Każdy kadr czeka na zdjęcie z realizacji Wallmasters.</p>
+   </div>
+   <div class="logo3d" aria-hidden="true"></div>
+  </div>
+  <div class="wrap fil" id="fil" role="group" aria-label="Kategorie galerii"></div>
+ </section>
+ <section class="flowwrap" aria-label="Karuzela realizacji">
+  <div class="flow" id="flow" tabindex="0" aria-label="Przewijana karuzela, użyj strzałek"></div>
+  <div class="wrap fnav"><button class="btn" type="button" id="fPrev">Poprzednie</button><span id="fCap" aria-live="polite"></span><button class="btn" type="button" id="fNext">Następne</button></div>
+ </section>
+ <section class="band alt">
+  <div class="wrap">
+   <div class="head2"><h2>Wszystkie kadry</h2><div style="display:grid;gap:8px;justify-items:start"><button class="btn" type="button" id="addBtn">Dodaj zdjęcia do podglądu</button><input type="file" id="files" accept="image/*" multiple hidden><span class="note">Zdjęcia dodane tutaj widzisz tylko na tym urządzeniu. Nie są zapisywane.</span></div></div>
+   <div class="ggrid" id="ggrid"></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap cta2"><h2>Chcesz takie ściany u siebie?</h2><a class="btn main" href="#kontakt">Zamów bezpłatną wycenę</a></div>
+ </section>
+</main>
+
+<dialog id="lb" aria-labelledby="lbT">
+ <div class="lbpic" id="lbPic"></div>
+ <div class="lbbar"><div><b id="lbT"></b><span id="lbC"></span></div><div class="grp"><button class="btn" type="button" id="lbP">Poprzednie</button><button class="btn" type="button" id="lbN">Następne</button><button class="btn main" type="button" id="lbX">Zamknij</button></div></div>
+</dialog>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#hero"><svg aria-hidden="true"><use href="#mark"/></svg><span class="wm"><b>WALLMASTERS</b><small>TWOJE WNĘTRZE, NASZA ROBOTA</small></span></a>
+  <span>Twoje wnętrze, nasza robota.</span>
+  <span><a href="#malowanie-natryskowe">Malowanie natryskowe</a> · <a href="#szpachlowanie-natryskowe">Szpachlowanie natryskowe</a> · <a href="#remonty">Remonty i budowa</a> · <a href="#galeria">Galeria</a></span>
+  <span>Malowanie natryskowe · Szpachlowanie natryskowe · NIP 966-221-61-52</span>
+ </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// header + reveal
+const hd=$('#top');
+addEventListener('scroll',()=>hd.classList.toggle('on',scrollY>20),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+
+// ---- 3D logo stacks (CSS, works on phones) ----
+document.querySelectorAll('.logo3d').forEach(el=>{let h='<div class="rot">';for(let i=14;i>0;i--)h+=`<svg style="transform:translateZ(${-i*1.8}px)"><use href="#markd"/></svg>`;el.innerHTML=h+'<svg style="transform:translateZ(1px)"><use href="#mark"/></svg></div>'});
+
+// ---- scroll-driven 3D for blocks + pointer tilt ----
+let S=[];
+const SEL='.ms,.brandtile,.wide,.tcard,.svc,.aud,.panel,.faq details,.tbl,.factors li,.steps li,#f,.sprayer,.gtile,.cinfo,.duo div,#porownanie .head2,.cta2';
+const pos=el=>{let y=0,x=0,e=el;while(e){y+=e.offsetTop;x+=e.offsetLeft;e=e.offsetParent}return[x,y]};
+let D=[];const HERO=document.querySelector('#hero .txt'),STG=document.getElementById('stage');
+const measure=()=>{for(const el of [...S,...D]){if(!el.offsetParent&&el.tagName!=='FORM'){el._ok=0;continue}const[x,y]=pos(el);el._x=x;el._y=y;el._w=el.offsetWidth;el._h=el.offsetHeight;el._ok=el._w>0}};
+const GL='.tcard,.ms,.svc,.aud,.brandtile,.gtile,.cinfo,.steps li,.panel,.duo div,.factors li';
+const collect=()=>{S=[...document.querySelectorAll(SEL)];S.forEach(el=>{el.classList.add('s3d');if(el._t)return;el._t=1;el._cx=el._cy=el._cz=0;el._ip=0;el._gx=50;el._gy=50;
+  el._img=el.querySelector('.frame img')||(el.classList.contains('wide')?el.querySelector('img'):null);
+  if(el.matches(GL)){if(getComputedStyle(el).position==='static')el.style.position='relative';const g=document.createElement('i');g.className='glare';g.setAttribute('aria-hidden','true');el.appendChild(g);el._gl=g;if(el.matches('.svc.key,.aud.biz'))el.classList.add('gl-dark')}})};
+const decos=()=>{if(D.length)return;let n=0;document.querySelectorAll('section.band').forEach(sec=>{if(sec.id==='hero')return;for(let k=0;k<1;k++){const d=document.createElement('div');d.className='deco';d.setAttribute('aria-hidden','true');
+  const left=(n+k)%2===0;const sz=180+((n*53+k*97)%160);d.style.cssText=`--sz:${sz}px;--op:${(.06+(n%3)*.02).toFixed(2)};${left?'left':'right'}:${-sz*.35+((n*31)%60)}px;top:${k?55:8}%`;
+  d.innerHTML='<svg viewBox="250 120 480 480"><path d="M290 582V388L492 162L696 388V560H402V430L560 268" fill="none" stroke="url(#g)" stroke-width="22" stroke-miterlimit="3"/></svg>';
+  d._sp=(k?1:-1)*(60+((n*17)%90));d._rot=(left?1:-1)*(8+n%10);d._rz=(n+k)%2?1:-1;sec.prepend(d);D.push(d)}n++})};
+const mouse={x:-1e4,y:-1e4,on:false};
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mouse.x=e.clientX;mouse.y=e.clientY;mouse.on=true;tick()},{passive:true});
+document.addEventListener('pointerleave',()=>{mouse.on=false;tick()});
+let qd=false,hy0=0;
+const L=(a,b,f)=>a+(b-a)*f;
+const apply=()=>{qd=false;const vh=innerHeight,vw=innerWidth,sx=scrollX,sy=scrollY;let moving=false;
+ const mxn=mouse.on?mouse.x/vw-.5:0,myn=mouse.on?mouse.y/vh-.5:0;
+ for(const el of S){if(!el._ok)continue;const top=el._y-sy;if(top+el._h<-300||top>vh+300)continue;
+  let p=((top+el._h/2)-vh/2)/vh;p=Math.max(-1.2,Math.min(1.2,p));
+  const k=el._h>420?.45:1;let hx=0,hy=0,mx=.5,my=.5;
+  if(mouse.on){const l=el._x-sx;mx=(mouse.x-l)/el._w;my=(mouse.y-top)/el._h;if(mx>=0&&mx<=1&&my>=0&&my<=1){hx=mx-.5;hy=my-.5}}
+  const hov=hx!==0||hy!==0;if(hov!==!!el._hov){el._hov=hov;el.classList.toggle('hov',hov)}
+  const side=el.dataset.side?+el.dataset.side:0;
+  const tx=p*9*k-hy*7,ty=hx*8+side*p*6,tz=-Math.abs(p)*36*k+(hov?12:0);
+  const f=.1;el._cx=L(el._cx,tx,f);el._cy=L(el._cy,ty,f);el._cz=L(el._cz,tz,f);
+  if(Math.abs(tx-el._cx)>.02||Math.abs(ty-el._cy)>.02||Math.abs(tz-el._cz)>.05)moving=true;
+  el.style.transform=`perspective(1100px) translate3d(0,${(p*5*k).toFixed(1)}px,${el._cz.toFixed(2)}px) rotateX(${el._cx.toFixed(3)}deg) rotateY(${el._cy.toFixed(3)}deg)`;
+  if(el._img){el._ip=L(el._ip,p,.12);if(Math.abs(p-el._ip)>.002)moving=true;el._img.style.transform=`scale(1.08) translate3d(0,${(-el._ip*3.5).toFixed(2)}%,0)`}
+  if(el._gl&&hov){el._gl.style.setProperty('--gx',(mx*100).toFixed(1)+'%');el._gl.style.setProperty('--gy',(my*100).toFixed(1)+'%')}}
+ for(const d of D){if(!d._ok)continue;const top=d._y-sy;if(top+d._h<-400||top>vh+400)continue;const p=((top+d._h/2)-vh/2)/vh;
+  d._p=L(d._p||0,p,.08);if(Math.abs(p-d._p)>.002)moving=true;d._m=L(d._m||0,mxn,.05);d._n=L(d._n||0,myn,.05);if(Math.abs(mxn-d._m)>.002)moving=true;
+  d.style.transform=`perspective(900px) translate3d(0,${(d._p*d._sp*.5).toFixed(1)}px,0) rotateY(${(d._p*14*d._rz).toFixed(2)}deg) rotateZ(${(d._p*d._rot*.4).toFixed(2)}deg)`}
+ if(HERO&&HERO.offsetParent){const h=Math.min(sy,vh);hy0=L(hy0,h,.15);if(Math.abs(h-hy0)>.3)moving=true;HERO.style.transform=`translate3d(0,${(hy0*.12).toFixed(1)}px,0)`;HERO.style.opacity='';if(STG)STG.style.transform=`translate3d(0,${(hy0*.06).toFixed(1)}px,0)`}
+ if(moving)tick()};
+const tick=()=>{if(!qd&&!reduce){qd=true;requestAnimationFrame(apply)}};
+new ResizeObserver(()=>{measure();tick()}).observe(document.body);
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);
+const sideMark=()=>document.querySelectorAll('.grid,.two,.ggrid,.faq,.factors,.msgrid,.brands').forEach(g=>{const kids=[...g.children];const cols=getComputedStyle(g).gridTemplateColumns.split(' ').length;kids.forEach((c,i)=>{const col=i%cols;c.dataset.side=cols<2?'':(col===0?-1:col===cols-1?1:0)})});
+
+// ---- gallery ----
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CATS=[['all','Wszystkie'],['natrysk','Malowanie natryskowe'],['gladz','Szpachlowanie natryskowe'],['remont','Remonty i wykończenia'],['obiekty','Biura, hale, lokale'],['budowa','Budowa']];
+const CN=Object.fromEntries(CATS);
+let items=[
+ {k:'natrysk',t:'Salon w nowym mieszkaniu',c:'#ebe6dc'},
+ {k:'natrysk',t:'Sypialnia w kolorze szałwii',c:'#a9b59c'},
+ {k:'obiekty',t:'Hala magazynowa',c:'#dcdee1',v:'hall'},
+ {k:'gladz',t:'Sufit i ściany z płyt G-K',c:'#f1efe9'},
+ {k:'natrysk',t:'Klatka schodowa',c:'#d8cdbb',v:'stairs'},
+ {k:'remont',t:'Łazienka',c:'#c7d1d1'},
+ {k:'obiekty',t:'Biuro open space',c:'#e1e5e8'},
+ {k:'gladz',t:'Gładź na starym tynku',c:'#e9e5dd'},
+ {k:'remont',t:'Kuchnia z jadalnią',c:'#c8b096'},
+ {k:'budowa',t:'Dom w technologii murowanej',c:'#e6dfd3',v:'house'},
+ {k:'gladz',t:'Poddasze po ociepleniu',c:'#ece7dc'},
+ {k:'obiekty',t:'Lokal usługowy',c:'#3a3c41'}
+];
+let cat='all',view=[];
+const pic=it=>it.img?`<img src="${it.img}" alt="${esc(it.t)}">`:`<div class="pic ${it.v||'room'}" style="--w:${it.c}" role="img" aria-label="Ilustracja: ${esc(it.t)}"><i class="ce"></i><i class="l"></i><i class="r"></i><i class="b"></i><i class="f"></i><i class="win"></i><i class="sh"></i></div>`;
+const sub=it=>CN[it.k]+(it.img?'':' · ilustracja');
+const flow=$('#flow'),gg=$('#ggrid');
+$('#fil').innerHTML=CATS.map(([k,n])=>`<button class="btn" type="button" data-k="${k}" aria-pressed="${k==='all'}">${n}</button>`).join('');
+const renderG=()=>{view=items.filter(i=>cat==='all'||i.k===cat);
+ flow.innerHTML=view.map((it,i)=>`<button class="fitem" type="button" data-i="${i}"><div class="frame">${pic(it)}</div><div class="cap"><b>${esc(it.t)}</b><span>${sub(it)}</span></div></button>`).join('');
+ gg.innerHTML=view.map((it,i)=>`<figure class="gtile" data-i="${i}" tabindex="0"><div class="frame">${pic(it)}</div><figcaption class="cap"><b>${esc(it.t)}</b><span>${sub(it)}</span></figcaption></figure>`).join('');
+ flow.scrollLeft=0;sideMark();collect();measure();updFlow();tick()};
+const fItems=()=>[...flow.children];
+let cur=0;
+const updFlow=()=>{const c=flow.scrollLeft+flow.clientWidth/2;let best=0,bd=1e9;
+ fItems().forEach((el,i)=>{const w=el.offsetWidth||1,d=(el.offsetLeft+w/2-c)/w,a=Math.abs(d);if(a<bd){bd=a;best=i}
+  const dd=Math.max(-2.5,Math.min(2.5,d));el.style.transform=reduce?'':`rotateY(${(-Math.sign(dd)*Math.min(Math.abs(dd)*42,52)).toFixed(1)}deg) translateZ(${(-Math.min(Math.abs(dd),1.6)*150).toFixed(0)}px)`;el.style.opacity=Math.max(.35,1-a*.28);el.style.zIndex=100-Math.round(a*10)});
+ cur=best;$('#fCap').textContent=view.length?`${best+1} z ${view.length}`:'Brak kadrów'};
+let fq=false;flow.addEventListener('scroll',()=>{if(!fq){fq=true;requestAnimationFrame(()=>{fq=false;updFlow()})}},{passive:true});
+const go=i=>{const el=fItems()[Math.max(0,Math.min(view.length-1,i))];el&&el.scrollIntoView({behavior:reduce?'auto':'smooth',inline:'center',block:'nearest'})};
+$('#fPrev').onclick=()=>go(cur-1);$('#fNext').onclick=()=>go(cur+1);
+flow.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+$('#fil').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;cat=b.dataset.k;$('#fil').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderG()});
+// lightbox
+const lb=$('#lb');let li=0;
+const show=i=>{li=(i+view.length)%view.length;const it=view[li];$('#lbPic').innerHTML=pic(it);$('#lbT').textContent=it.t;$('#lbC').textContent=sub(it)};
+const open=i=>{show(i);try{lb.showModal()}catch{lb.setAttribute('open','')}};
+flow.addEventListener('click',e=>{const b=e.target.closest('.fitem');if(!b)return;const i=+b.dataset.i;i===cur?open(i):go(i)});
+gg.addEventListener('click',e=>{const f=e.target.closest('.gtile');f&&open(+f.dataset.i)});
+gg.addEventListener('keydown',e=>{const f=e.target.closest('.gtile');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+f.dataset.i)}});
+$('#lbP').onclick=()=>show(li-1);$('#lbN').onclick=()=>show(li+1);$('#lbX').onclick=()=>lb.close?lb.close():lb.removeAttribute('open');
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(li+1);if(e.key==='ArrowLeft')show(li-1)});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+// local photo preview
+$('#addBtn').onclick=()=>$('#files').click();
+$('#files').addEventListener('change',e=>{const fs=[...e.target.files].filter(f=>f.type.startsWith('image/'));if(!fs.length)return;
+ items=fs.map(f=>({k:cat==='all'?'natrysk':cat,t:f.name.replace(/\.[^.]+$/,''),img:URL.createObjectURL(f)})).concat(items);renderG();e.target.value=''});
+// routing between tabs (each <main> is a page)
+const mains=[...document.querySelectorAll('body>main')],mb=$('#mBtn'),mn=$('#mnav');
+const setMenu=o=>{mn.hidden=!o;mb.setAttribute('aria-expanded',o);mb.textContent=o?'Zamknij':'Menu'};
+mb.onclick=()=>setMenu(mn.hidden);
+mn.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+const route=()=>{const h=location.hash.slice(1),el=h&&document.getElementById(h),pg=el?(el.tagName==='MAIN'?el:el.closest('main')):null,cur=pg||$('#home');
+ setMenu(false);const changed=cur.hidden;mains.forEach(m=>m.hidden=m!==cur);
+ const pid=cur.id==='home'?'':cur.id;document.querySelectorAll('nav .links a,#mnav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+pid?'page':'false'));
+ if(!el||el===cur){if(changed||el)scrollTo(0,0)}else requestAnimationFrame(()=>el.scrollIntoView());
+ if(cur.id==='galeria')requestAnimationFrame(updFlow);sideMark();collect();measure();tick()};
+addEventListener('hashchange',route);
+renderG();sideMark();collect();decos();measure();route();addEventListener('resize',()=>{sideMark();measure();updFlow()});addEventListener('load',()=>{measure();tick()});
+
+// form
+$('#f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('#name').value.trim(),p=$('#phone').value.trim();
+ if(!n||!p){$('#err').textContent='Podaj imię lub firmę oraz telefon.';(n?$('#phone'):$('#name')).focus();return}
+ $('#err').textContent='';
+ const sc=[...document.querySelectorAll('.chips input:checked')].map(i=>i.value).join(', ')||'nie wybrano';
+ const city=$('#city').value.trim(),area=$('#area').value,msg=$('#msg').value.trim();
+ $('#txt').textContent=['Zapytanie o wycenę – Wallmasters',`Klient: ${n}`,`Telefon: ${p}`,city&&`Miejscowość: ${city}`,`Zakres: ${sc}`,area&&`Metraż: ok. ${area} m²`,`Termin: ${$('#when').value}`,msg&&`Opis: ${msg}`].filter(Boolean).join('\n');
+ $('#out').classList.add('on');
+});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#txt').textContent);$('#copy').textContent='Skopiowano'}catch{$('#copy').textContent='Zaznacz i skopiuj ręcznie'}});
+
+if(window.THREE){
+const T=THREE;
+const STOPS=['#4c1d95','#1d4ed8','#16a34a','#facc15','#f97316','#dc2626'].map(c=>new T.Color(c)),POS=[0,.22,.46,.64,.82,1];
+const spec=t=>{t=Math.max(0,Math.min(1,t));let i=0;while(i<POS.length-2&&t>POS[i+1])i++;return STOPS[i].clone().lerp(STOPS[i+1],(t-POS[i])/(POS[i+1]-POS[i]))};
+const dot=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.4,'rgba(255,255,255,.6)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new T.CanvasTexture(c)})();
+const makeEnv=ren=>{
+ const s=new T.Scene();
+ s.add(new T.Mesh(new T.SphereGeometry(20,24,16),new T.MeshBasicMaterial({color:0xcfcac0,side:T.BackSide})));
+ const box=(c,x,y,z,w,h)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:c,side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)};
+ box(0xffffff,0,9,4,16,3);box(0xffffff,-7,2,8,3,9);box(0xffffff,7,1,8,2,9);box(0x1a1a1a,-12,0,0,5,12);box(0x1a1a1a,12,0,0,5,12);box(0x3a3a3a,0,-10,2,14,3);
+ const pm=new T.PMREMGenerator(ren);const t=pm.fromScene(s,.02).texture;pm.dispose();return t;
+};
+
+// ---------- HERO 3D LOGO ----------
+(()=>{
+ const stage=$('#stage');
+ try{
+ const ren=new T.WebGLRenderer({antialias:true,alpha:true});
+ ren.setPixelRatio(Math.min(devicePixelRatio,2));
+ ren.outputEncoding=T.sRGBEncoding;ren.toneMapping=T.NoToneMapping;
+ ren.localClippingEnabled=true;
+ stage.prepend(ren.domElement);
+ const scene=new T.Scene();scene.environment=makeEnv(ren);
+ const cam=new T.PerspectiveCamera(30,1,.1,100);cam.position.set(0,-.3,12.4);cam.lookAt(0,-.45,0);
+ const toW=([x,y])=>[(x-493)/100,-(y-371)/100];
+ const W=.44,h=W/2,D=.62;
+ const strip=(pts,e0,e1)=>{
+  const dir=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy);return[dx/l,dy/l]};
+  const L=[],R=[],n=pts.length;
+  for(let i=0;i<n;i++){
+   const p=pts[i].slice(),d0=i>0?dir(pts[i-1],pts[i]):null,d1=i<n-1?dir(pts[i],pts[i+1]):null;
+   let nx,ny,k=h;
+   if(!d0){nx=-d1[1];ny=d1[0];p[0]-=d1[0]*e0;p[1]-=d1[1]*e0}
+   else if(!d1){nx=-d0[1];ny=d0[0];p[0]+=d0[0]*e1;p[1]+=d0[1]*e1}
+   else{const a=[-d0[1],d0[0]],b=[-d1[1],d1[0]];nx=a[0]+b[0];ny=a[1]+b[1];const l=Math.hypot(nx,ny);nx/=l;ny/=l;k=h/(nx*a[0]+ny*a[1])}
+   L.push([p[0]+nx*k,p[1]+ny*k]);R.push([p[0]-nx*k,p[1]-ny*k]);
+  }
+  const s=new T.Shape();L.concat(R.reverse()).forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));return s;
+ };
+ const P=[[290,582],[290,388],[492,162],[696,388],[696,560],[402,560],[402,430],[560,268]].map(toW);
+ const shapes=[strip(P.slice(0,6),0,h),strip(P.slice(5),h,h*1.3)];
+ const X0=-2.25,X1=2.25;
+ const geo=shapes.map(s=>{
+  const g=new T.ExtrudeGeometry(s,{depth:D,bevelEnabled:true,bevelThickness:.07,bevelSize:.035,bevelSegments:5,curveSegments:1});
+  g.translate(0,0,-D/2);
+  const p=g.attributes.position,uv=new Float32Array(p.count*2);
+  for(let v=0;v<p.count;v++){uv[v*2]=(p.getX(v)+2.43)/4.8;uv[v*2+1]=(p.getY(v)+2.29)/4.8}
+  g.setAttribute('uv',new T.BufferAttribute(uv,2));g.computeVertexNormals();return g;
+ });
+ const clip=new T.Plane(new T.Vector3(-1,0,0),reduce?9:-3.2);
+ const logoTex=new T.TextureLoader().load('logo-tex.png');logoTex.encoding=T.sRGBEncoding;logoTex.anisotropy=8;
+ const mat=new T.MeshPhysicalMaterial({map:logoTex,metalness:.06,roughness:.32,clearcoat:1,clearcoatRoughness:.06,envMapIntensity:1,clippingPlanes:[clip],clipShadows:true});
+ const rmat=mat.clone();rmat.transparent=true;rmat.opacity=.12;rmat.depthWrite=false;rmat.clippingPlanes=[clip];
+ const rig=new T.Group(),logo=new T.Group(),refl=new T.Group();
+ geo.forEach(g=>{logo.add(new T.Mesh(g,mat));refl.add(new T.Mesh(g,rmat))});
+ const base=-2.11-h-.06;
+ refl.scale.y=-1;refl.position.y=base*2;
+ rig.add(logo,refl);rig.position.y=.15;scene.add(rig);
+ // floor line glow
+ const floor=new T.Mesh(new T.PlaneGeometry(7,7),new T.MeshBasicMaterial({map:dot,transparent:true,opacity:.35,depthWrite:false,color:0x1a1712}));
+ floor.rotation.x=-Math.PI/2;floor.position.y=base+.15;floor.scale.set(1.1,.3,1);rig.add(floor);
+ // lights
+ scene.add(new T.AmbientLight(0xffffff,.5));
+ const key=new T.DirectionalLight(0xffffff,1.4);key.position.set(-4,6,7);scene.add(key);
+ const r1=new T.PointLight(0xffffff,.9,18);r1.position.set(-5,-1,3);scene.add(r1);
+ const r2=new T.PointLight(0xffffff,.9,18);r2.position.set(5,2,3);scene.add(r2);
+ const sweep=new T.PointLight(0xffffff,0,6);scene.add(sweep);
+ // mist
+ const N=0,pg=new T.BufferGeometry(),pp=new Float32Array(N*3),pc=new Float32Array(N*3),meta=[];
+ for(let i=0;i<N;i++){const a=Math.random()*Math.PI*2,r=2.9+Math.random()*2.6,y=(Math.random()-.5)*6;meta.push({a,r,y,s:.15+Math.random()*.5,w:.04+Math.random()*.12});const c=spec((Math.cos(a)*r+5)/10);pc.set([c.r,c.g,c.b],i*3)}
+ pg.setAttribute('position',new T.BufferAttribute(pp,3));pg.setAttribute('color',new T.BufferAttribute(pc,3));
+ const mist=new T.Points(pg,new T.PointsMaterial({size:.07,map:dot,vertexColors:true,transparent:true,opacity:.55,depthWrite:false}));
+ scene.add(mist);
+ // reveal sparks
+ const SN=0,sg=new T.BufferGeometry(),spp=new Float32Array(SN*3),spc=new Float32Array(SN*3),sv=[];
+ for(let i=0;i<SN;i++){sv.push({life:0,vx:0,vy:0,vz:0});spp.set([0,-99,0],i*3)}
+ sg.setAttribute('position',new T.BufferAttribute(spp,3));sg.setAttribute('color',new T.BufferAttribute(spc,3));
+ const sparks=new T.Points(sg,new T.PointsMaterial({size:.12,map:dot,vertexColors:true,transparent:true,depthWrite:false}));
+ logo.add(sparks);
+ let si=0;
+ const emit=x=>{if(!SN)return;for(let k=0;k<7;k++){const i=si++%SN,s=sv[i];s.life=1;s.vx=.01+Math.random()*.04;s.vy=(Math.random()-.5)*.05;s.vz=(Math.random()-.2)*.06;spp.set([x,-2.3+Math.random()*4.6,(Math.random()-.5)*.6],i*3);const c=spec((x-X0)/(X1-X0));spc.set([c.r,c.g,c.b],i*3)}};
+
+ const size=()=>{const w=stage.clientWidth,hh=stage.clientHeight;ren.setSize(w,hh,false);cam.aspect=w/hh;cam.fov=w/hh<.9?34:30;cam.updateProjectionMatrix()};
+ const ro=new ResizeObserver(size);ro.observe(stage);size();
+ // interaction
+ let tx=0,ty=0,cx=0,cy=0,spin=0,vel=0,drag=null;
+ addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+ stage.addEventListener('pointerdown',e=>{drag={x:e.clientX,t:performance.now()};vel=0;stage.setPointerCapture(e.pointerId)});
+ stage.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;drag.x=e.clientX;vel=dx*.012;spin+=vel});
+ const up=()=>drag=null;stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+ let vis=true,raf=0;
+ const vo=new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis&&!reduce)go()});vo.observe(stage);
+ const clock=new T.Clock();let t0=null;
+ const frame=()=>{
+  const t=clock.getElapsedTime();if(t0===null)t0=t;const rt=t-t0;
+  const s=Math.min(1,scrollY/innerHeight);
+  // reveal
+  if(clip.constant<9){const k=Math.min(1,rt/1.9),e=1-(1-k)**3;clip.constant=-3.2+e*6.6;emit(clip.constant);sweep.intensity=1.6*(1-k);sweep.position.set(clip.constant,0,1.5);if(k>=1){clip.constant=9}}
+  cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;
+  if(!drag){vel*=.94;spin+=vel;spin*=.985}
+  rig.rotation.y=Math.sin(rt*.3)*.32+cx*.8+spin+s*1.1;
+  logo.rotation.x=cy*.35;refl.rotation.x=-cy*.35;
+  logo.position.y=Math.sin(rt*.9)*.07;refl.position.y=base*2-logo.position.y;
+  for(let i=0;i<N;i++){const m=meta[i];m.a+=m.s*.004;m.y+=m.s*.006;if(m.y>3)m.y=-3;pp[i*3]=Math.cos(m.a)*m.r;pp[i*3+1]=m.y+Math.sin(rt+m.a)*m.w;pp[i*3+2]=Math.sin(m.a)*m.r*.55-.6}
+  if(N)pg.attributes.position.needsUpdate=true;
+  for(let i=0;i<SN;i++){const p=sv[i];if(p.life<=0)continue;p.life-=.02;p.vy-=.0012;spp[i*3]+=p.vx;spp[i*3+1]+=p.vy;spp[i*3+2]+=p.vz;if(p.life<=0)spp[i*3+1]=-99}
+  if(SN)sg.attributes.position.needsUpdate=true;
+  ren.render(scene,cam);
+ };
+ function go(){cancelAnimationFrame(raf);const f=()=>{if(!vis)return;frame();raf=requestAnimationFrame(f)};f()}
+ stage.classList.add('gl');
+ if(reduce){frame();addEventListener('scroll',frame,{passive:true})}else go();
+ }catch(e){console.warn(e)}
+})();
+
+// ---------- SPRAY DEMO ----------
+(()=>{
+ const box=$('#sprayer');
+ const colors=[['Biel','#f2f0ea'],['Szałwia','#9fae94'],['Grafit','#4a4c52'],['Terakota','#c0714f'],['Błękit','#7f9fb8']];
+ let paint=colors[1][1];
+ $('#colors').innerHTML=colors.map(([n,c],i)=>`<button type="button" class="sw" data-c="${c}" aria-label="Kolor: ${n}" title="${n}" aria-pressed="${i===1}" style="background:${c}"></button>`).join('');
+ try{
+ const ren=new T.WebGLRenderer({antialias:true,alpha:true});
+ ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.outputEncoding=T.sRGBEncoding;ren.toneMapping=T.ACESFilmicToneMapping;
+ box.prepend(ren.domElement);
+ const scene=new T.Scene();scene.environment=makeEnv(ren);
+ const cam=new T.PerspectiveCamera(34,16/9,.1,100);cam.position.set(2.2,.4,8.4);cam.lookAt(-.2,0,0);
+ // wall texture
+ const cv=document.createElement('canvas');cv.width=1280;cv.height=800;const cx=cv.getContext('2d');
+ const raw=()=>{cx.globalCompositeOperation='source-over';cx.fillStyle='#8e8a82';cx.fillRect(0,0,1280,800);
+  for(let i=0;i<9000;i++){const l=90+Math.random()*70|0;cx.fillStyle=`rgba(${l},${l-3},${l-8},.5)`;cx.fillRect(Math.random()*1280,Math.random()*800,1+Math.random()*3,1+Math.random()*3)}
+  [320,640,960].forEach(x=>{cx.fillStyle='rgba(225,222,214,.75)';cx.fillRect(x-14,0,28,800);cx.fillStyle='rgba(200,196,188,.6)';for(let y=0;y<800;y+=6)cx.fillRect(x-14+Math.random()*4,y,24,3)});
+  for(let i=0;i<40;i++){cx.fillStyle='rgba(210,206,198,.7)';cx.beginPath();cx.arc(Math.random()*1280,Math.random()*800,4+Math.random()*7,0,7);cx.fill()}
+ };
+ raw();
+ const tex=new T.CanvasTexture(cv);tex.encoding=T.sRGBEncoding;tex.anisotropy=4;
+ const WW=6.4,WH=4;
+ const wallG=new T.Group();wallG.rotation.y=-.28;scene.add(wallG);
+ const wall=new T.Mesh(new T.BoxGeometry(WW,WH,.16),[0,1,2,3].map(()=>new T.MeshStandardMaterial({color:0xcfc9bd,roughness:.9})).concat([new T.MeshStandardMaterial({map:tex,roughness:.85}),new T.MeshStandardMaterial({color:0xcfc9bd})]));
+ wall.position.z=-.08;wallG.add(wall);
+ const floor=new T.Mesh(new T.PlaneGeometry(14,8),new T.MeshStandardMaterial({color:0xd9d4c9,roughness:.95}));floor.rotation.x=-Math.PI/2;floor.position.set(0,-WH/2,2.5);wallG.add(floor);
+ // spray gun
+ const gun=new T.Group();
+ const metal=new T.MeshStandardMaterial({color:0xd4d4d8,metalness:.9,roughness:.25}),dark=new T.MeshStandardMaterial({color:0x1d1d22,metalness:.4,roughness:.5}),yel=new T.MeshStandardMaterial({color:0xfacc15,metalness:.2,roughness:.4});
+ const cyl=(r1,r2,l,m)=>new T.Mesh(new T.CylinderGeometry(r1,r2,l,24),m);
+ const barrel=cyl(.05,.05,1.1,metal);barrel.rotation.x=Math.PI/2;barrel.position.z=.55;gun.add(barrel);
+ const tip=cyl(.03,.09,.16,dark);tip.rotation.x=-Math.PI/2;tip.position.z=.02;gun.add(tip);
+ const guard=new T.Mesh(new T.BoxGeometry(.34,.06,.1),yel);guard.position.z=.12;gun.add(guard);
+ const body=new T.Mesh(new T.BoxGeometry(.16,.28,.36),dark);body.position.set(0,-.1,1.15);gun.add(body);
+ const grip=new T.Mesh(new T.BoxGeometry(.14,.6,.18),yel);grip.position.set(0,-.48,1.25);grip.rotation.x=.22;gun.add(grip);
+ const hoseC=new T.CatmullRomCurve3([new T.Vector3(0,-.75,1.3),new T.Vector3(0,-1.3,1.6),new T.Vector3(.6,-1.9,2.6),new T.Vector3(1.5,-2,3.6)]);
+ const hose=new T.Mesh(new T.TubeGeometry(hoseC,30,.045,8),dark);gun.add(hose);
+ wallG.add(gun);
+ // spray particles
+ const N=700,pg=new T.BufferGeometry(),pp=new Float32Array(N*3),pc=new Float32Array(N*3),ps=[];
+ for(let i=0;i<N;i++){ps.push({l:0});pp.set([0,-99,0],i*3)}
+ pg.setAttribute('position',new T.BufferAttribute(pp,3));pg.setAttribute('color',new T.BufferAttribute(pc,3));
+ const spray=new T.Points(pg,new T.PointsMaterial({size:.06,map:dot,vertexColors:true,transparent:true,opacity:.9,depthWrite:false}));
+ wallG.add(spray);
+ scene.add(new T.HemisphereLight(0xffffff,0xb8b2a6,.8));
+ const key=new T.DirectionalLight(0xffffff,1.5);key.position.set(-5,4,6);scene.add(key);
+ const rim=new T.PointLight(0xfacc15,0,4);wallG.add(rim);
+ const size=()=>{const w=box.clientWidth,hh=box.clientHeight;ren.setSize(w,hh,false);cam.aspect=w/hh;cam.position.z=w/hh<1.2?11:8.4;cam.updateProjectionMatrix()};
+ const ro=new ResizeObserver(size);ro.observe(box);size();
+
+ const ROWS=6,DUR=7.5,DIST=1.05;
+ let job=null,queue=[],pi=0,last=null;
+ const phaseEl=$('#phase'),pctEl=$('#pct'),barEl=$('#barI');
+ const setBtns=m=>{$('#bSzp').setAttribute('aria-pressed',m==='szp');$('#bMal').setAttribute('aria-pressed',m==='mal')};
+ const start=m=>{job={m,t:0,col:m==='szp'?'#ecebe6':paint};last=null;setBtns(m);phaseEl.textContent=m==='szp'?'Szpachlowanie natryskowe: gładź':'Malowanie natryskowe: farba'};
+ const pathAt=k=>{const f=k*ROWS,row=Math.min(ROWS-1,f|0),u=f-row,dir=row%2?-1:1,x=dir>0?-WW/2-.2+u*(WW+.4):WW/2+.2-u*(WW+.4),y=WH/2-(row+.5)*(WH/ROWS);return[x,y]};
+ const stamp=(x,y,col)=>{const px=(x/WW+.5)*1280,py=(.5-y/WH)*800,r=95;const g=cx.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,col+'e6');g.addColorStop(.55,col+'99');g.addColorStop(1,col+'00');cx.fillStyle=g;cx.beginPath();cx.arc(px,py,r,0,7);cx.fill()};
+ const paintSeg=(a,b,col)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1]),n=Math.max(1,Math.ceil(d/.06));for(let i=1;i<=n;i++)stamp(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n,col)};
+ const finishAll=m=>{const col=m==='szp'?'#ecebe6':paint;for(let k=0;k<=1;k+=.002){const p=pathAt(k);if(last)paintSeg(last,p,col);last=p}last=null;tex.needsUpdate=true};
+ const gp=[0,0];
+ let vis=false,raf=0,started=false;
+ const frame=dt=>{
+  if(job){
+   job.t+=dt/DUR;const k=Math.min(1,job.t),p=pathAt(k);
+   if(last)paintSeg(last,p,job.col);last=p;tex.needsUpdate=true;
+   gp[0]=p[0];gp[1]=p[1];
+   pctEl.textContent=Math.round(k*100)+'%';barEl.style.width=k*100+'%';
+   const c=new T.Color(job.col);
+   for(let e=0;e<14;e++){const i=pi++%N,s=ps[i];s.l=1;s.sx=p[0];s.sy=p[1];s.tx=p[0]+(Math.random()-.5)*.7;s.ty=p[1]+(Math.random()-.5)*.7;s.sp=.05+Math.random()*.05;pc.set([c.r,c.g,c.b],i*3)}
+   rim.intensity=1.2;rim.color.set(job.col);rim.position.set(p[0],p[1],.5);
+   if(k>=1){const m=job.m;job=null;rim.intensity=0;phaseEl.textContent=m==='szp'?'Gładź gotowa. Teraz malowanie natryskowe.':'Ściana pomalowana';setBtns('');if(queue.length)setTimeout(()=>start(queue.shift()),600)}
+  }
+  gun.position.x+=(gp[0]-gun.position.x)*.25;gun.position.y+=(gp[1]-gun.position.y)*.25;gun.position.z=DIST;
+  gun.rotation.y=(gp[0]-gun.position.x)*-.6;
+  for(let i=0;i<N;i++){const s=ps[i];if(s.l<=0)continue;s.l-=s.sp;const q=1-s.l;pp[i*3]=s.sx+(s.tx-s.sx)*q;pp[i*3+1]=s.sy+(s.ty-s.sy)*q-q*q*.05;pp[i*3+2]=DIST*(1-q)+.02;if(s.l<=0)pp[i*3+1]=-99}
+  pg.attributes.position.needsUpdate=true;
+  ren.render(scene,cam);
+ };
+ let prev=performance.now();
+ const loop=()=>{if(!vis)return;const n=performance.now(),dt=Math.min(.05,(n-prev)/1000);prev=n;frame(dt);raf=requestAnimationFrame(loop)};
+ const vo=new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis){if(!started){started=true;if(reduce){finishAll('szp');finishAll('mal');phaseEl.textContent='Ściana pomalowana';pctEl.textContent='100%';barEl.style.width='100%'}else{queue=['mal'];start('szp')}}prev=performance.now();if(reduce)frame(0);else loop()}},{threshold:.35});
+ vo.observe(box);
+ const run=m=>{queue=[];if(reduce){finishAll(m);phaseEl.textContent=m==='szp'?'Gładź gotowa':'Ściana pomalowana';frame(0)}else start(m)};
+ $('#bSzp').onclick=()=>run('szp');
+ $('#bMal').onclick=()=>run('mal');
+ $('#bReset').onclick=()=>{queue=[];job=null;last=null;raw();tex.needsUpdate=true;phaseEl.textContent='Surowa ściana';pctEl.textContent='0%';barEl.style.width='0';setBtns('');frame(0)};
+ $('#colors').addEventListener('click',e=>{const b=e.target.closest('.sw');if(!b)return;paint=b.dataset.c;document.querySelectorAll('.sw').forEach(s=>s.setAttribute('aria-pressed',s===b));if(job&&job.m==='mal')job.col=paint});
+ box.classList.add('gl');
+ }catch(e){console.warn(e)}
+})();
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
