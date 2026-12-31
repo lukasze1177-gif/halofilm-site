@@ -132,3 +132,4 @@
  .nh .t3-e .film{inset:0}
  .nh .t3-e .film img,.nh .t3-e .film video{object-position:center 42%}
 }
+.su-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.su-b button{min-height:44px;padding:0 18px;border-radius:14px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;font:inherit;font-size:16px;cursor:pointer}.su-b button[aria-pressed=true]{background:var(--lim);border-color:var(--lim);color:#0c0d09}.su-b button:focus-visible{outline:3px solid #fff;outline-offset:2px}
